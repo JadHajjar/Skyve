@@ -167,6 +167,10 @@ public class PackageNameUtil : IPackageNameUtil
 		{
 			tags.Add((Color.FromArgb(100, 100, 100), _locale.Get("Private").One.ToUpper()));
 		}
+		else if (workshopInfo.AccessLevel == Domain.Enums.AccessLevel.Hidden)
+		{
+			tags.Add((Color.FromArgb(100, 100, 100), _locale.Get("Hidden").One.ToUpper()));
+		}
 
 		if (workshopInfo.IsBanned)
 		{

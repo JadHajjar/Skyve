@@ -133,7 +133,7 @@ public class CompatibilityReportList : SlickStackedListControl<ICompatibilityInf
 
 			PackageSorting.LoadOrder => items
 				.OrderBy(x => !x.Item.IsIncluded())
-				.ThenByDescending(x => x.Item.GetPackage() is null ? 0 : _modUtil.GetLoadOrder(x.Item.GetPackage()!))
+				.ThenBy(x => x.Item.GetPackage() is IPackage package ? _modUtil.GetLoadOrder(package) : int.MaxValue)
 				.ThenBy(x => x.Item.ToString()),
 
 			_ => items
@@ -675,7 +675,7 @@ public class CompatibilityReportList : SlickStackedListControl<ICompatibilityInf
 	private void DrawDots(PaintEventArgs e, Rectangle rectangle, Point cursor)
 	{
 		var isHovered = rectangle.Contains(cursor);
-		using var img = IconManager.GetIcon("VertialMore", rectangle.Height * 3 / 4).Color(isHovered ? FormDesign.Design.ActiveColor : FormDesign.Design.IconColor);
+		using var img = IconManager.GetIcon("VerticalMore", rectangle.Height * 3 / 4).Color(isHovered ? FormDesign.Design.ActiveColor : FormDesign.Design.IconColor);
 
 		e.Graphics.DrawImage(img, rectangle.CenterR(img.Size));
 	}

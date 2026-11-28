@@ -4,5 +4,6 @@ public enum AccessLevel
 {
 	Public,
 	Unlisted,
-	Private
+	Private,
+	Hidden
 }

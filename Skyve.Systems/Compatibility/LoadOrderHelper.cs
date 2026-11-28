@@ -23,140 +23,129 @@ internal class LoadOrderHelper : ILoadOrderHelper
 		_compatibilityManager = (CompatibilityManager)compatibilityManager;
 	}
 
-	private List<ModInfo> GetEntities()
-	{
-		var entities = new List<ModInfo>();
-
-		foreach (var mod in _packageManager.Packages)
-		{
-			var info = _skyveDataManager.GetPackageCompatibilityInfo(mod);
-			var interaction = info?.Interactions?.FirstOrDefault(x => x.Type is InteractionType.RequiredPackages);
-			var loadOrder = info?.Interactions?.FirstOrDefault(x => x.Type is InteractionType.LoadAfter);
-
-			entities.Add(new ModInfo(mod
-				, (interaction?.Packages.SelectWhereNotNull(x => (IPackageIdentity)new GenericPackageIdentity(x)).ToArray() ?? new IPackageIdentity[0])!
-				, (loadOrder?.Packages.SelectWhereNotNull(x => (IPackageIdentity)new GenericPackageIdentity(x)).ToArray() ?? new IPackageIdentity[0])!));
-		}
-
-		return entities;
-	}
-
 	public IEnumerable<IPackage> GetOrderedMods()
 	{
-		var entities = GetEntities();
+		return OrderMods(_packageManager.Packages);
+	}
+
+	/// <summary>
+	/// Orders the mods so that every mod loads after the mods it requires and the mods it should load after.
+	/// Mods without constraints between them keep the order they were given in.
+	/// A cycle in the constraints is broken by loading its earliest mod first.
+	/// </summary>
+	public IEnumerable<T> OrderMods<T>(IEnumerable<T> mods) where T : IPackage
+	{
+		var entities = mods.Distinct(x => x.Id).Select((x, i) => new ModInfo<T>(x, i)).ToList();
+
+		if (entities.Count == 0)
+		{
+			return [];
+		}
+
+		var entitiesById = entities.ToDictionary(x => x.Mod.Id);
 
 		foreach (var entity in entities)
 		{
-			foreach (var item in entity.RequiredMods)
+			var interactions = _skyveDataManager.GetPackageCompatibilityInfo(entity.Mod)?.Interactions;
+
+			if (interactions is null)
 			{
-				Increment(entities, item, entity.Mod, 0);
+				continue;
 			}
-		}
 
-		bool changed;
-		var runs = 10;
+			var loadFirstIds = interactions
+				.Where(x => x.Type is InteractionType.RequiredPackages or InteractionType.LoadAfter)
+				.SelectMany(x => x.Packages ?? [])
+				.Where(x => !x.IsDlc)
+				.Select(x => x.Id)
+				.Distinct();
 
-		do
-		{
-			changed = false;
-
-			foreach (var entity in entities)
+			foreach (var id in loadFirstIds)
 			{
-				if (entity.LoadAfterMods.Length > 0)
+				foreach (var other in GetEntities(id, entitiesById, entity.Mod.Id))
 				{
-					var loadAfter = entity.LoadAfterMods.SelectMany(x => GetEntity(x, entities, entity.Mod)).AllWhere(x => x is not null);
-
-					if (loadAfter.Count > 0)
+					if (other.LoadsBefore.Add(entity))
 					{
-						var order = loadAfter.Min(x => x.Order) - 1;
-
-						if (order != entity.Order)
-						{
-							changed = true;
-							entity.Order = order;
-						}
+						entity.PendingCount++;
 					}
 				}
 			}
 		}
-		while (changed && --runs > 0);
 
-		return entities.OrderByDescending(x => x.Order).Select(x => x.Mod);
-	}
+		var ordered = new List<T>(entities.Count);
+		var ready = new SortedSet<ModInfo<T>>(entities.Where(x => x.PendingCount == 0), ModInfo<T>.IndexComparer);
+		var remaining = new SortedSet<ModInfo<T>>(entities, ModInfo<T>.IndexComparer);
 
-	private void Increment(List<ModInfo> modEntityMap, IPackageIdentity identity, IPackageIdentity original, int nesting)
-	{
-		if (nesting++ > 100)
+		while (remaining.Count > 0)
 		{
-			return;
+			// When a cycle leaves nothing ready, load the earliest remaining mod to break it
+			var next = ready.Count > 0 ? ready.Min : remaining.Min;
+
+			ready.Remove(next);
+			remaining.Remove(next);
+			ordered.Add(next.Mod);
+
+			foreach (var dependant in next.LoadsBefore)
+			{
+				if (remaining.Contains(dependant) && --dependant.PendingCount <= 0)
+				{
+					ready.Add(dependant);
+				}
+			}
 		}
 
-		foreach (var entity in GetEntity(identity, modEntityMap, original))
-		{
-			entity.Order += 100;
+		return ordered;
+	}
 
-			foreach (var item in entity.RequiredMods)
+	private IEnumerable<ModInfo<T>> GetEntities<T>(string id, Dictionary<string, ModInfo<T>> entitiesById, string originalId) where T : IPackage
+	{
+		var found = new HashSet<string>();
+
+		foreach (var packageId in GetMatchingIds(id))
+		{
+			if (packageId != originalId && found.Add(packageId) && entitiesById.TryGetValue(packageId, out var entity))
 			{
-				Increment(modEntityMap, item, identity, nesting);
+				yield return entity;
 			}
 		}
 	}
 
-	private IEnumerable<ModInfo> GetEntity(IPackageIdentity identity, List<ModInfo> modEntityMap, IPackageIdentity original)
+	private IEnumerable<string> GetMatchingIds(string id)
 	{
-		var indexedPackage = _skyveDataManager.TryGetPackageInfo(identity.Id);
+		yield return id;
 
-		foreach (var item in modEntityMap.Where(x => identity.Is(x.Mod)))
-		{
-			yield return item;
-		}
+		var indexedPackage = _skyveDataManager.TryGetPackageInfo(id);
 
 		if (indexedPackage is null)
 		{
 			yield break;
 		}
 
+		// Other mods of the same group, alternatives or successors also fulfill the requirement
 		foreach (var item in indexedPackage.Group)
 		{
-			if (item.Key != identity.Id)
+			if (item.Key != id)
 			{
 				foreach (var package in _compatibilityManager.FindPackage(item.Value, true))
 				{
-					if (original.Id != package.Id)
-					{
-						foreach (var entity in modEntityMap.Where(x => x.Mod.Id == package.Id))
-						{
-							yield return entity;
-						}
-					}
+					yield return package.Id;
 				}
 			}
 		}
 
 		foreach (var package in _compatibilityManager.FindPackage(indexedPackage, true))
 		{
-			if (original.Id != package.Id)
-			{
-				foreach (var entity in modEntityMap.Where(x => x.Mod.Id == package.Id))
-				{
-					yield return entity;
-				}
-			}
+			yield return package.Id;
 		}
 	}
 
-	private class ModInfo
+	private class ModInfo<T>(T mod, int index) where T : IPackage
 	{
-		public int Order = 1000;
-		public IPackage Mod;
-		public IPackageIdentity[] RequiredMods;
-		public IPackageIdentity[] LoadAfterMods;
+		public static readonly IComparer<ModInfo<T>> IndexComparer = Comparer<ModInfo<T>>.Create((x, y) => x.Index.CompareTo(y.Index));
 
-		public ModInfo(IPackage mod, IPackageIdentity[] requiredMods, IPackageIdentity[] afterLoadMods)
-		{
-			Mod = mod;
-			RequiredMods = requiredMods;
-			LoadAfterMods = afterLoadMods;
-		}
+		public T Mod { get; } = mod;
+		public int Index { get; } = index;
+		public HashSet<ModInfo<T>> LoadsBefore { get; } = [];
+		public int PendingCount { get; set; }
 	}
 }

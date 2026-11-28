@@ -38,6 +38,10 @@ public interface IPlaysetManager
 	Task<bool> SetPlaysetThumbnail(IPlayset playset, string selectedPath);
 	Task MigratePlaysetThumbnails();
 
+#if CS2
+	Task<bool> SetKeepModsDownloaded(IPlayset playset, bool keepModsDownloaded);
+#endif
+
 #if CS1
 	IPlayset TemporaryPlayset { get; }
 

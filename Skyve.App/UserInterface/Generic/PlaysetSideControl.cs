@@ -242,7 +242,7 @@ public class PlaysetSideControl : SlickControl
 		e.Graphics.DrawRoundedRectangle(pen, backRect.Pad(-1), borderRadius);
 
 		var isHovered = DotsRect.Contains(CursorLocation);
-		using var img = IconManager.GetIcon("VertialMore", DotsRect.Height * 3 / 4).Color(isHovered ? FormDesign.Design.ActiveColor : onBannerColor);
+		using var img = IconManager.GetIcon("VerticalMore", DotsRect.Height * 3 / 4).Color(isHovered ? FormDesign.Design.ActiveColor : onBannerColor);
 
 		e.Graphics.DrawImage(img, DotsRect.CenterR(img.Size));
 

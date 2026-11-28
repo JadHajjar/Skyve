@@ -291,7 +291,7 @@ public partial class ItemListControl : SlickStackedListControl<IPackageIdentity,
 
 			PackageSorting.LoadOrder => items
 				.OrderBy(x => !x.Item.GetLocalPackage()?.IsIncluded())
-				.ThenBy(x => x.Item.GetPackage() is IPackage package ? _modUtil.GetLoadOrder(package) : 0)
+				.ThenBy(x => x.Item.GetPackage() is IPackage package ? _modUtil.GetLoadOrder(package) : int.MaxValue)
 				.ThenBy(x => x.Item.CleanName()),
 
 			_ => items

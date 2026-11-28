@@ -672,7 +672,7 @@ public class CompatibilityMessageControl : SlickControl
 	private void DrawDots(PaintEventArgs e, Rectangle rectangle, Point cursor)
 	{
 		var isHovered = rectangle.Contains(cursor);
-		using var img = IconManager.GetIcon("VertialMore", rectangle.Height * 3 / 4).Color(isHovered ? FormDesign.Design.ActiveColor : FormDesign.Design.IconColor);
+		using var img = IconManager.GetIcon("VerticalMore", rectangle.Height * 3 / 4).Color(isHovered ? FormDesign.Design.ActiveColor : FormDesign.Design.IconColor);
 
 		e.Graphics.DrawImage(img, rectangle.CenterR(img.Size));
 	}

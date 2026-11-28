@@ -360,7 +360,7 @@ public class PlaysetListControl : SlickStackedListControl<IPlayset, PlaysetListC
 		e.Graphics.DrawRoundedRectangle(pen, backRect.Pad(-1), borderRadius);
 
 		var isHovered = e.Rects.DotsRect.Contains(CursorLocation);
-		using var img = IconManager.GetIcon("VertialMore", e.Rects.DotsRect.Height * 3 / 4).Color(isHovered ? FormDesign.Design.ActiveColor : textBrush.Color);
+		using var img = IconManager.GetIcon("VerticalMore", e.Rects.DotsRect.Height * 3 / 4).Color(isHovered ? FormDesign.Design.ActiveColor : textBrush.Color);
 
 		e.Graphics.DrawImage(img, e.Rects.DotsRect.CenterR(img.Size));
 
@@ -489,7 +489,7 @@ public class PlaysetListControl : SlickStackedListControl<IPlayset, PlaysetListC
 
 		SlickButton.Draw(e.Graphics, new ButtonDrawArgs
 		{
-			Icon = "VertialMore",
+			Icon = "VerticalMore",
 			BorderRadius = borderRadius,
 			Rectangle = e.Rects.DotsRect,
 			Cursor = CursorLocation,

@@ -68,7 +68,7 @@ public partial class ItemListControl
 		private void DrawDots(ItemPaintEventArgs<IPackageIdentity, Rectangles> e)
 		{
 			var isHovered = e.Rects.DotsRect.Contains(CursorLocation);
-			using var img = IconManager.GetIcon("VertialMore", e.Rects.IncludedRect.Height * 3 / 4).Color(isHovered ? FormDesign.Design.ActiveColor : FormDesign.Design.IconColor);
+			using var img = IconManager.GetIcon("VerticalMore", e.Rects.IncludedRect.Height * 3 / 4).Color(isHovered ? FormDesign.Design.ActiveColor : FormDesign.Design.IconColor);
 
 			e.Graphics.DrawImage(img, e.Rects.DotsRect.CenterR(img.Size));
 		}

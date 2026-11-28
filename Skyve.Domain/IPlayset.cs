@@ -16,6 +16,9 @@ public interface IPlayset : IThumbnailObject
 	ulong ModSize { get; set; }
 	IOnlinePlayset? OnlineInfo { get; }
 	PlaysetOwnership Ownership { get; }
+#if CS2
+	bool KeepModsDownloaded { get; }
+#endif
 #if CS1
 	bool Temporary { get; }
 	int AssetCount { get; }
@@ -76,5 +79,8 @@ public enum PlaysetOwnership
 	Other,
 	OwnedByCurrentUser,
 	OwnedByOtherLocalUser,
-	SubscribedByCurrentUser
+	SubscribedByCurrentUser,
+	LocalOnly,
+	OwnedWhileLoggedOut,
+	SubscribedWhileLoggedOut
 }
