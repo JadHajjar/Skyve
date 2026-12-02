@@ -450,6 +450,9 @@
   "CopyPlaysetLink": "Copia l'ID di questo playset",
   "FailedToUploadPlayset": "Impossibile caricare il tuo playset",
   "FailedToDeletePlayset": "Impossibile eliminare il tuo playset",
+  "ExternalLinkTitle": "Open external link",
+  "ExternalLinkWarning": "This link leads to {0}, a website outside of Paradox Mods and Skyve. Only continue if you trust this website.",
+  "ExternalLinkQuestion": "Do you want to open it?",
   "FailedToUpdatePlayset": "Impossibile aggiornare il tuo playset",
   "ImportFromLink": "Importa un playset utilizzando il suo ID",
   "PastePlaysetId": "Inserisci l'ID o il link del playset che desideri importare",
@@ -723,5 +726,11 @@
   "SubscribedPlayset": "Playset sottoscritto",
   "ExportPlayset": "Esporta playset",
   "PlaysetSharedSuccessfully": "Il tuo playset è stato condiviso con successo.",
-  "FailedToSharePlayset": "Impossibile condividere il tuo playset. Riprova più tardi."
+  "FailedToSharePlayset": "Impossibile condividere il tuo playset. Riprova più tardi.",
+  "WorkshopTagsHint": "Click a tag to include it, click again to exclude it",
+  "WorkshopFeed": "Feed",
+  "WorkshopFeed_All": "All mods",
+  "WorkshopFeed_FollowedCreators": "By followed creators",
+  "IncludeCreditedMods": "Include credited mods",
+  "IncludeCreditedMods_Tip": "Also show the mods this creator is credited on as a collaborator"
 }
