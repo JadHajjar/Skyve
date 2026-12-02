@@ -450,6 +450,9 @@
   "CopyPlaysetLink": "이 플레이 세팅의 ID 복사",
   "FailedToUploadPlayset": "플레이 세팅 업로드에 실패했습니다",
   "FailedToDeletePlayset": "플레이 세팅 삭제에 실패했습니다",
+  "ExternalLinkTitle": "Open external link",
+  "ExternalLinkWarning": "This link leads to {0}, a website outside of Paradox Mods and Skyve. Only continue if you trust this website.",
+  "ExternalLinkQuestion": "Do you want to open it?",
   "FailedToUpdatePlayset": "플레이 세팅 업데이트에 실패했습니다",
   "ImportFromLink": "플레이 세팅 ID로 플레이 세팅 가져오기",
   "PastePlaysetId": "가져올 플레이셋의 ID 또는 링크를 입력하세요",
@@ -723,5 +726,11 @@
   "SubscribedPlayset": "구독한 플레이셋",
   "ExportPlayset": "플레이셋 내보내기",
   "PlaysetSharedSuccessfully": "플레이셋이 성공적으로 공유되었습니다.",
-  "FailedToSharePlayset": "플레이셋 공유에 실패했습니다. 나중에 다시 시도해 주세요."
+  "FailedToSharePlayset": "플레이셋 공유에 실패했습니다. 나중에 다시 시도해 주세요.",
+  "WorkshopTagsHint": "Click a tag to include it, click again to exclude it",
+  "WorkshopFeed": "Feed",
+  "WorkshopFeed_All": "All mods",
+  "WorkshopFeed_FollowedCreators": "By followed creators",
+  "IncludeCreditedMods": "Include credited mods",
+  "IncludeCreditedMods_Tip": "Also show the mods this creator is credited on as a collaborator"
 }
