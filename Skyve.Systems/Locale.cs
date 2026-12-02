@@ -961,6 +961,21 @@ public class Locale : LocaleHelper, ILocale
 	public static Translation ExportPlayset => _instance.GetText("ExportPlayset");
 
 	/// <summary>
+	/// Do you want to open it?
+	/// </summary>
+	public static Translation ExternalLinkQuestion => _instance.GetText("ExternalLinkQuestion");
+
+	/// <summary>
+	/// Open external link
+	/// </summary>
+	public static Translation ExternalLinkTitle => _instance.GetText("ExternalLinkTitle");
+
+	/// <summary>
+	/// This link leads to {0}, a website outside of Paradox Mods and Skyve. Only continue if you trust this website.
+	/// </summary>
+	public static Translation ExternalLinkWarning => _instance.GetText("ExternalLinkWarning");
+
+	/// <summary>
 	/// Fade out disabled mods &amp; assets
 	/// </summary>
 	public static Translation FadeDisabledItems => _instance.GetText("FadeDisabledItems");
@@ -1285,6 +1300,16 @@ public class Locale : LocaleHelper, ILocale
 	/// Include Auto-Save savegames while backing up savegame files
 	/// </summary>
 	public static Translation IncludeAutoSavesBackup => _instance.GetText("IncludeAutoSavesBackup");
+
+	/// <summary>
+	/// Include credited mods
+	/// </summary>
+	public static Translation IncludeCreditedMods => _instance.GetText("IncludeCreditedMods");
+
+	/// <summary>
+	/// Also show the mods this creator is credited on as a collaborator
+	/// </summary>
+	public static Translation IncludeCreditedModsTip => _instance.GetText("IncludeCreditedMods_Tip");
 
 	/// <summary>
 	/// Included
@@ -2901,6 +2926,26 @@ public class Locale : LocaleHelper, ILocale
 	/// Workshop &amp; In-Game Tags
 	/// </summary>
 	public static Translation WorkshopAndGameTags => _instance.GetText("WorkshopAndGameTags");
+
+	/// <summary>
+	/// Feed
+	/// </summary>
+	public static Translation WorkshopFeed => _instance.GetText("WorkshopFeed");
+
+	/// <summary>
+	/// All mods
+	/// </summary>
+	public static Translation WorkshopFeedAll => _instance.GetText("WorkshopFeed_All");
+
+	/// <summary>
+	/// By followed creators
+	/// </summary>
+	public static Translation WorkshopFeedFollowedCreators => _instance.GetText("WorkshopFeed_FollowedCreators");
+
+	/// <summary>
+	/// Click a tag to include it, click again to exclude it
+	/// </summary>
+	public static Translation WorkshopTagsHint => _instance.GetText("WorkshopTagsHint");
 
 	/// <summary>
 	/// Do you want to skip those packages?

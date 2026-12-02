@@ -18,6 +18,14 @@ public interface IPlayset : IThumbnailObject
 	PlaysetOwnership Ownership { get; }
 #if CS2
 	bool KeepModsDownloaded { get; }
+	/// <summary>
+	/// The version of the playset that is loaded.
+	/// </summary>
+	string? Version { get; }
+	/// <summary>
+	/// The version a subscribed playset is pinned to, null when it follows the latest published version.
+	/// </summary>
+	string? PreferredVersion { get; }
 #endif
 #if CS1
 	bool Temporary { get; }

@@ -12,6 +12,11 @@ public class AuthorControl : SlickControl
 
 	public IUser? Author { get; set; }
 
+	/// <summary>
+	/// Optional role shown after the name, e.g. the title of a collaborator's contribution.
+	/// </summary>
+	public string? Role { get; set; }
+
 	public AuthorControl()
 	{
 		Cursor = Cursors.Hand;
@@ -56,7 +61,7 @@ public class AuthorControl : SlickControl
 		var authorColor = UserIcon.GetUserColor(Author.Id?.ToString() ?? string.Empty, true);
 		var args = new ButtonDrawArgs
 		{
-			Text = user?.Name ?? Author.Name,
+			Text = string.IsNullOrWhiteSpace(Role) ? user?.Name ?? Author.Name : $"{user?.Name ?? Author.Name}  ·  {Role}",
 			Icon = "Author",
 			AvailableSize = GetAvailableSize(),
 			HoverState = base.HoverState & ~HoverState.Focused,

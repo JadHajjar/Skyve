@@ -6,11 +6,70 @@ using System.Windows.Forms;
 namespace Skyve.App.Utilities;
 public static class PlatformUtil
 {
+	/// <summary>
+	/// Websites Skyve links to, or that are part of the game's ecosystem, which open without asking first.
+	/// Subdomains of these are trusted as well.
+	/// </summary>
+	private static readonly string[] _trustedDomains =
+	[
+		"paradoxplaza.com",
+		"paradoxinteractive.com",
+		"paradoxwikis.com",
+		"skyve-mod.com",
+		"steamcommunity.com",
+		"steampowered.com",
+		"steamstatic.com",
+		"github.com",
+		"discord.com",
+		"discord.gg",
+		"youtube.com",
+		"youtu.be",
+		"crowdin.com",
+		"icons8.com",
+	];
+
+	/// <summary>
+	/// Opens links found in content, like mod descriptions, inside the app when possible (e.g. a mod or creator page).
+	/// Returns true when the link was handled.
+	/// </summary>
+	public static Func<string, bool>? InAppLinkHandler { get; set; }
+
+	/// <summary>
+	/// Opens a link found in content, like a mod's description or links, inside the app when it leads to a page
+	/// the app can show, otherwise in the browser.
+	/// </summary>
+	public static void OpenContentLink(string? url)
+	{
+		if (url is null or "")
+		{
+			return;
+		}
+
+		try
+		{
+			if (InAppLinkHandler?.Invoke(url) == true)
+			{
+				return;
+			}
+		}
+		catch (Exception ex)
+		{
+			ServiceCenter.Get<ILogger>().Exception(ex, $"Failed to open the URL in the app: '{url}'");
+		}
+
+		OpenUrl(url);
+	}
+
 	public static void OpenUrl(string? url)
 	{
 		try
 		{
 			if (url is null or "")
+			{
+				return;
+			}
+
+			if (!ConfirmExternalLink(url))
 			{
 				return;
 			}
@@ -44,6 +103,52 @@ public static class PlatformUtil
 		{
 			ServiceCenter.Get<ILogger>().Exception(ex, $"Failed to open the URL: '{url}'");
 		}
+	}
+
+	/// <summary>
+	/// Links to websites that aren't trusted ask for confirmation first, showing the website's domain,
+	/// since links in mod descriptions and creator profiles can lead anywhere.
+	/// </summary>
+	private static bool ConfirmExternalLink(string url)
+	{
+		if (!Uri.TryCreate(url, UriKind.Absolute, out var uri) && !Uri.TryCreate("https://" + url, UriKind.Absolute, out uri))
+		{
+			return true;
+		}
+
+		if (uri.Scheme is "steam")
+		{
+			return true;
+		}
+
+		var isWeb = uri.Scheme == Uri.UriSchemeHttp || uri.Scheme == Uri.UriSchemeHttps;
+		var host = uri.Host.ToLowerInvariant();
+
+		if (isWeb && _trustedDomains.Any(x => host == x || host.EndsWith("." + x)))
+		{
+			return true;
+		}
+
+		// Links that aren't websites show their whole address instead, as they could open anything
+		var domain = isWeb && !string.IsNullOrEmpty(host) ? (host.StartsWith("www.") ? host.Substring(4) : host) : url;
+		var form = Program.MainForm;
+		var result = DialogResult.None;
+
+		void Show()
+		{
+			result = MessagePrompt.Show(Locale.ExternalLinkWarning.Format(domain) + "\r\n\r\n" + Locale.ExternalLinkQuestion, Locale.ExternalLinkTitle, PromptButtons.YesNo, PromptIcons.Warning, form: form);
+		}
+
+		if (form is not null && form.InvokeRequired)
+		{
+			form.Invoke(Show);
+		}
+		else
+		{
+			Show();
+		}
+
+		return result == DialogResult.Yes;
 	}
 
 	public static bool ExecuteSteam(string args)

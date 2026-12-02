@@ -90,7 +90,10 @@ public class PC_WorkshopList : PanelContent
 			   null,
 			   WorkshopTagsControl.SelectedTags.ToArray(),
 			   limit: 30,
-			   page: page);
+			   page: page,
+			   excludedTags: WorkshopTagsControl.ExcludedTags.ToArray(),
+			   includeCreditedMods: LC_Items.IncludeCreditedMods,
+			   feed: LC_Items.Feed);
 		}
 		else
 		{
@@ -100,7 +103,10 @@ public class PC_WorkshopList : PanelContent
 			   LC_Items.TB_Search.Text,
 			   WorkshopTagsControl.SelectedTags.ToArray(),
 			   limit: 30,
-			   page: page);
+			   page: page,
+			   excludedTags: WorkshopTagsControl.ExcludedTags.ToArray(),
+			   feed: LC_Items.Feed,
+			   includeCreditedMods: LC_Items.IncludeCreditedMods);
 		}
 
 		LC_Items.PaginationControl!.SetTotalCount(list.TotalCount);

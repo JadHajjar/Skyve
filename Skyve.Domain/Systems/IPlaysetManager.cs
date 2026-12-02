@@ -27,7 +27,7 @@ public interface IPlaysetManager
 	Task SetIncludedForAll(IEnumerable<IPackageIdentity> packages, bool value, bool withVersion = true, bool promptForDependencies = true);
 	Task SetEnabledForAll(IPackageIdentity package, bool value);
 	Task SetEnabledForAll(IEnumerable<IPackageIdentity> packages, bool value);
-	Task<IPlayset?> ClonePlayset(IPlayset playset);
+	Task<IPlayset?> ClonePlayset(IPlayset playset, string? name = null, string? description = null, string? version = null);
 	IPlayset? GetPlayset(string id);
 	ICustomPlayset GetCustomPlayset(IPlayset playset);
 	Task DeactivateActivePlayset();
@@ -36,10 +36,13 @@ public interface IPlaysetManager
 	Task<object> GenerateImportPlayset(IPlayset? playset, bool sharing = false, bool includeOnline = true);
 	Task<bool> SharePlayset(IPlayset playset, string name, string description);
 	Task<bool> SetPlaysetThumbnail(IPlayset playset, string selectedPath);
-	Task MigratePlaysetThumbnails();
 
 #if CS2
 	Task<bool> SetKeepModsDownloaded(IPlayset playset, bool keepModsDownloaded);
+	Task<bool> SetFollowLatestVersion(IPlayset playset, bool followLatestVersion);
+	Task<bool> CleanUpOldModVersions(IEnumerable<IPackageIdentity> packages);
+	Task<List<IPackage>> GetUnusedModVersions();
+	Task<int> RemoveUnusedModVersions();
 #endif
 
 #if CS1

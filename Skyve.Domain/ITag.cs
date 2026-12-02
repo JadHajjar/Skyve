@@ -16,4 +16,5 @@ public interface IWorkshopTag : ITag
 	int? UsageCount { get; set; }
 	int Depth { get; set; }
 	int? Order { get; set; }
+	Enums.TagFilterMode FilterMode { get; }
 }

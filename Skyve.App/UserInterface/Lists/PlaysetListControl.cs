@@ -190,6 +190,17 @@ public class PlaysetListControl : SlickStackedListControl<IPlayset, PlaysetListC
 			{
 				try
 				{
+#if CS2
+					// The thumbnail is the playset's cover, set through the SDK
+					var playset = item.Item;
+
+					if (!await _playsetManager.SetPlaysetThumbnail(playset, imagePrompt.SelectedPath))
+					{
+						MessagePrompt.Show(LocaleHelper.GetGlobalText("PlaysetThumbnailFailed"), PromptButtons.OK, PromptIcons.Error, form: Program.MainForm);
+					}
+
+					Invalidate(playset);
+#else
 					var customPlayset = item.Item.GetCustomPlayset();
 
 					customPlayset.SetThumbnail(Image.FromFile(imagePrompt.SelectedPath));
@@ -197,6 +208,7 @@ public class PlaysetListControl : SlickStackedListControl<IPlayset, PlaysetListC
 					_playsetManager.Save(customPlayset);
 
 					Invalidate(item.Item);
+#endif
 				}
 				catch { }
 			}

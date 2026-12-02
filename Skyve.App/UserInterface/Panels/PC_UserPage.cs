@@ -39,8 +39,22 @@ public partial class PC_UserPage : PanelContent
 
 		LC_Items.TB_Search.Placeholder = "SearchGenericPackages";
 
+		CB_IncludeCreditedMods = new()
+		{
+			Text = "IncludeCreditedMods",
+			Checked = true,
+			AutoSize = true,
+			Cursor = System.Windows.Forms.Cursors.Hand,
+		};
+
+		CB_IncludeCreditedMods.CheckChanged += async (_, _) => await LC_Items.RefreshItems();
+		LC_Items.FLP_Search.Controls.Add(CB_IncludeCreditedMods);
+		SlickTip.SetTo(CB_IncludeCreditedMods, "IncludeCreditedMods_Tip");
+
 		LC_Items.ListControl.Loading = true;
 	}
+
+	private readonly SlickCheckbox CB_IncludeCreditedMods;
 
 	protected override async void OnCreateControl()
 	{
@@ -57,7 +71,7 @@ public partial class PC_UserPage : PanelContent
 
 	protected async Task<IEnumerable<IPackageIdentity>> GetItems(CancellationToken cancellationToken)
 	{
-		return (await _workshopService.GetWorkshopItemsByUserAsync(User.Id!)).Mods;
+		return (await _workshopService.GetWorkshopItemsByUserAsync(User.Id!, includeCreditedMods: CB_IncludeCreditedMods.Checked)).Mods;
 	}
 
 	protected async Task SetIncluded(IEnumerable<IPackageIdentity> filteredItems, bool included)
@@ -86,6 +100,8 @@ public partial class PC_UserPage : PanelContent
 	protected override void UIChanged()
 	{
 		base.UIChanged();
+
+		CB_IncludeCreditedMods.Margin = UI.Scale(new System.Windows.Forms.Padding(5));
 	}
 
 	protected override void DesignChanged(FormDesign design)

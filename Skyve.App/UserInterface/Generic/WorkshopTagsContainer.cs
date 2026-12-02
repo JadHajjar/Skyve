@@ -6,6 +6,7 @@ public partial class WorkshopTagsContainer : SlickControl
 {
 	public static List<IWorkshopTag> Tags => WorkshopTagsControl.Tags;
 	public static List<string> SelectedTags => WorkshopTagsControl.SelectedTags;
+	public static List<string> ExcludedTags => WorkshopTagsControl.ExcludedTags;
 
 	public event EventHandler SelectedTagChanged { add => tagControl.SelectedTagChanged += value; remove => tagControl.SelectedTagChanged -= value; }
 
@@ -16,15 +17,43 @@ public partial class WorkshopTagsContainer : SlickControl
 		this.TryInvoke(SetControlState);
 	}
 
+	/// <summary>
+	/// Filter shown above the tags while searching by a creator, like the in-game mods UI.
+	/// Includes the mods the creator is credited on as a collaborator.
+	/// </summary>
+	public SlickCheckbox CB_IncludeCreditedMods { get; }
+
 	public WorkshopTagsContainer()
 	{
 		InitializeComponent();
+
+		CB_IncludeCreditedMods = new SlickCheckbox
+		{
+			Text = "IncludeCreditedMods",
+			Checked = true,
+			AutoSize = true,
+			Cursor = Cursors.Hand,
+			Visible = false,
+			Anchor = AnchorStyles.Left,
+		};
+
+		SlickTip.SetTo(CB_IncludeCreditedMods, "IncludeCreditedMods_Tip");
+
+		// Insert a row for the filter between the title and the tags
+		tableLayoutPanel1.RowCount = 3;
+		tableLayoutPanel1.RowStyles.Insert(1, new RowStyle());
+		tableLayoutPanel1.SetRow(panel1, 2);
+		tableLayoutPanel1.SetRowSpan(scroll, 3);
+		tableLayoutPanel1.SetRowSpan(slickSpacer1, 3);
+		tableLayoutPanel1.Controls.Add(CB_IncludeCreditedMods, 1, 1);
+		tableLayoutPanel1.SetColumnSpan(CB_IncludeCreditedMods, 2);
 
 		Dock = DockStyle.Right;
 		Margin = default;
 		tagControl.SelectedTagChanged += TagControl_SelectedTagChanged;
 		title.Text = LocaleSlickUI.Tags.Plural.ToUpper();
 		buttonClear.Text = LocaleSlickUI.Clear.ToUpper();
+		SlickTip.SetTo(tagControl, "WorkshopTagsHint");
 		TagControl_SelectedTagChanged(this, EventArgs.Empty);
 		SetControlState();
 	}
@@ -46,9 +75,9 @@ public partial class WorkshopTagsContainer : SlickControl
 
 	private void TagControl_SelectedTagChanged(object sender, EventArgs e)
 	{
-		title.Text = Locale.TagCount.FormatPlural(SelectedTags.Count).ToUpper();
+		title.Text = Locale.TagCount.FormatPlural(SelectedTags.Count + ExcludedTags.Count).ToUpper();
 
-		if (SelectedTags.Count > 0)
+		if (SelectedTags.Count + ExcludedTags.Count > 0)
 		{
 			tableLayoutPanel1.ColumnStyles[2].SizeType = SizeType.AutoSize;
 			title.Anchor = AnchorStyles.Left;
@@ -73,6 +102,8 @@ public partial class WorkshopTagsContainer : SlickControl
 		buttonClear.Font = UI.Font(6F);
 		buttonClear.Padding = UI.Scale(new Padding(2, 2, 2, 1));
 		buttonClear.Margin = UI.Scale(new Padding(2,2,4,2));
+		CB_IncludeCreditedMods.Font = UI.Font(7.5F);
+		CB_IncludeCreditedMods.Margin = UI.Scale(new Padding(4, 2, 4, 4));
 	}
 
 	protected override void DesignChanged(FormDesign design)
@@ -91,7 +122,7 @@ public partial class WorkshopTagsContainer : SlickControl
 
 	private void scroll_Scroll(object sender, ScrollEventArgs? e)
 	{
-		var backColor = SelectedTags.Count > 0|| scroll.Percentage > 0 ? FormDesign.Design.BackColor.Tint(Lum: FormDesign.Design.IsDarkTheme ? 6 : -6) : FormDesign.Design.AccentBackColor;
+		var backColor = SelectedTags.Count + ExcludedTags.Count > 0 || scroll.Percentage > 0 ? FormDesign.Design.BackColor.Tint(Lum: FormDesign.Design.IsDarkTheme ? 6 : -6) : FormDesign.Design.AccentBackColor;
 
 		if (BackColor != backColor)
 		{

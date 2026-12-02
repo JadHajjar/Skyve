@@ -32,7 +32,7 @@ public class LinkControl : SlickImageControl
 
 		if (Display && e.Button == MouseButtons.Left)
 		{
-			PlatformUtil.OpenUrl(Link.Url);
+			PlatformUtil.OpenContentLink(Link.Url);
 		}
 		else if (Display && e.Button == MouseButtons.Right)
 		{

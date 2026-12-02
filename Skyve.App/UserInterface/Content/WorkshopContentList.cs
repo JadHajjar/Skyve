@@ -9,6 +9,18 @@ namespace Skyve.App.UserInterface.Content;
 public class WorkshopContentList : ContentList
 {
 	private ulong _id;
+	private readonly Dropdowns.WorkshopFeedDropDown DD_Feed;
+	public readonly SlickCheckbox CB_IncludeCreditedMods;
+
+	/// <summary>
+	/// The selected feed, only mods by followed creators when the user picked it and is logged in.
+	/// </summary>
+	public WorkshopFeed Feed => DD_Feed.Visible ? DD_Feed.SelectedItem : WorkshopFeed.All;
+
+	/// <summary>
+	/// Whether mods the searched creator is credited on (as a collaborator) are included in an author search.
+	/// </summary>
+	public bool IncludeCreditedMods => CB_IncludeCreditedMods.Checked;
 
 	public WorkshopContentList(SkyvePage page, bool loaded, GetAllItems getItems, Func<LocaleHelper.Translation> getItemText) : base(page, loaded, getItems, getItemText)
 	{
@@ -17,6 +29,30 @@ public class WorkshopContentList : ContentList
 
 		TLP_Main.SetColumn(DD_SearchTime, 3);
 		DD_SearchTime.Visible = true;
+
+		DD_Feed = new()
+		{
+			AccentBackColor = true,
+			Cursor = Cursors.Hand,
+			HideLabel = true,
+			ItemHeight = 24,
+			Text = "WorkshopFeed",
+			TabIndex = DD_SearchTime.TabIndex,
+		};
+
+		DD_Feed.SelectedItemChanged += OnFeedOrCreditsChanged;
+		TLP_Main.ColumnStyles[2] = new ColumnStyle(SizeType.AutoSize);
+		TLP_Main.Controls.Add(DD_Feed, 2, 1);
+
+#if CS2
+		var workshopService = ServiceCenter.Get<IWorkshopService>();
+
+		DD_Feed.Visible = workshopService.IsLoggedIn;
+		workshopService.OnLogin += () => this.TryInvoke(() => { DD_Feed.Visible = true; UpdateCreditedModsVisibility(); });
+		workshopService.OnLogout += () => this.TryInvoke(() => { DD_Feed.Visible = false; UpdateCreditedModsVisibility(); });
+#else
+		DD_Feed.Visible = false;
+#endif
 
 		PaginationControl = new()
 		{
@@ -27,6 +63,13 @@ public class WorkshopContentList : ContentList
 		TagsControl = new();
 
 		TagsControl.SelectedTagChanged += FilterChanged;
+
+		// The credited mods filter sits above the tags and only applies to searches limited to creators:
+		// searching by a creator ("@creator") or browsing the mods of followed creators
+		CB_IncludeCreditedMods = TagsControl.CB_IncludeCreditedMods;
+		CB_IncludeCreditedMods.CheckChanged += OnFeedOrCreditsChanged;
+		TB_Search.TextChanged += (_, _) => UpdateCreditedModsVisibility();
+		UpdateCreditedModsVisibility();
 
 		TLP_Main.Controls.Add(TagsControl, TLP_Main.ColumnCount - 1, TLP_Main.RowCount - 1);
 
@@ -59,12 +102,35 @@ public class WorkshopContentList : ContentList
 		DD_SearchTime.Enabled = DD_Sorting.SelectedItem is PackageSorting.Best;
 	}
 
-	//protected override void UIChanged()
-	//{
-	//	base.UIChanged();
+	protected override void UIChanged()
+	{
+		base.UIChanged();
 
-	//	C_TagButtons.Height = C_TagButtons.Height == 0 ? 0 : UI.Scale(28);
-	//}
+		var size = UI.Scale(30) - 6;
+
+		DD_Feed.Width = UI.Scale(150);
+		DD_Feed.Margin = UI.Scale(new Padding(5));
+		DD_Feed.MaximumSize = new Size(9999, size);
+		DD_Feed.MinimumSize = new Size(0, size);
+	}
+
+	private void OnFeedOrCreditsChanged(object sender, EventArgs e)
+	{
+		if (sender == DD_Feed)
+		{
+			UpdateCreditedModsVisibility();
+		}
+
+		OnSearch();
+	}
+
+	private void UpdateCreditedModsVisibility()
+	{
+		if (CB_IncludeCreditedMods is not null)
+		{
+			CB_IncludeCreditedMods.Visible = TB_Search.Text.StartsWith("@") || Feed is WorkshopFeed.FollowedCreators;
+		}
+	}
 
 	//protected override void RefreshAuthorAndTags()
 	//{
