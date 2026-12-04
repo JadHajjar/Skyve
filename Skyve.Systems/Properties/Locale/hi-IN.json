@@ -450,6 +450,9 @@
   "CopyPlaysetLink": "इस प्लेसेट की ID कॉपी करें",
   "FailedToUploadPlayset": "आपका प्लेसेट अपलोड करने में विफल",
   "FailedToDeletePlayset": "आपका प्लेसेट हटाने में विफल",
+  "ExternalLinkTitle": "Open external link",
+  "ExternalLinkWarning": "This link leads to {0}, a website outside of Paradox Mods and Skyve. Only continue if you trust this website.",
+  "ExternalLinkQuestion": "Do you want to open it?",
   "FailedToUpdatePlayset": "आपका प्लेसेट अपडेट करने में विफल",
   "ImportFromLink": "प्रोफ़ाइल ID का उपयोग करके एक प्रोफ़ाइल आयात करें",
   "PastePlaysetId": "जिस प्लेसेट को आप आयात करना चाहते हैं उसकी ID या लिंक दर्ज करें",
@@ -723,5 +726,11 @@
   "SubscribedPlayset": "सब्सक्राइब किया गया प्लेसेट",
   "ExportPlayset": "प्लेसेट निर्यात करें",
   "PlaysetSharedSuccessfully": "आपका प्लेसेट सफलतापूर्वक साझा कर दिया गया है।",
-  "FailedToSharePlayset": "आपका प्लेसेट साझा करने में विफल। कृपया बाद में फिर से प्रयास करें।"
+  "FailedToSharePlayset": "आपका प्लेसेट साझा करने में विफल। कृपया बाद में फिर से प्रयास करें।",
+  "WorkshopTagsHint": "Click a tag to include it, click again to exclude it",
+  "WorkshopFeed": "Feed",
+  "WorkshopFeed_All": "All mods",
+  "WorkshopFeed_FollowedCreators": "By followed creators",
+  "IncludeCreditedMods": "Include credited mods",
+  "IncludeCreditedMods_Tip": "Also show the mods this creator is credited on as a collaborator"
 }

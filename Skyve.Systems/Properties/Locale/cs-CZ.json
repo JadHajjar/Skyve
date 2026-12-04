@@ -12,7 +12,7 @@
   "IncludesItemsYouDoNotHave": "Zahrnuje položky, které nemáte",
   "OtherPlaysets": "Ostatní playsety",
   "ViewPlaysets": "Zobrazit vaše playsety",
-  "AddPlayset": "Přidat playsety",
+  "AddPlayset": "Přidat playset",
   "LHT": "Jízda vlevo",
   "TotalAssetSize": "{0} zahrnutých assetů",
   "CompatibilityStatus": "Stav kompatibility",
@@ -103,7 +103,7 @@
   "ModIsPrivate": "Položka je soukromá",
   "YourDlcs": "Vaše DLC",
   "AllDlcs": "Všechny DLC",
-  "DLCs": "DLCS & CCPS",
+  "DLCs": "DLC & CCP",
   "LaunchTooltip": "Kliknutím spustíte/zastavíte Cities: Skylines nebo použijte {0} kdekoli v aplikaci",
   "SelectedFileInvalid": "Vybraný soubor je neplatný",
   "ThemeUIScale": "Motiv a měřítko uživatelského rozhraní",
@@ -295,9 +295,9 @@
   "Local": "Místní",
   "Workshop": "Dílna",
   "CompatibilityReport": "Zpráva kompatibility",
-  "Enabled": "Povoleno",
-  "Disabled": "Deaktivované",
-  "Included": "Zahrnuta",
+  "Enabled": "Povolen",
+  "Disabled": "Deaktivován",
+  "Included": "Zahrnut",
   "Excluded": "Vyloučen",
   "OutOfDate": "Zastaralý",
   "PackageStatus": "Stav balíčku",
@@ -313,7 +313,7 @@
   },
   "Asset": {
     "One": "Doplněk",
-    "Plural": "Assety"
+    "Plural": "Doplňky"
   },
   "Package": {
     "One": "Balík",
@@ -450,6 +450,9 @@
   "CopyPlaysetLink": "Kopírovat ID tohoto playsetu",
   "FailedToUploadPlayset": "Nepodařilo se nahrát playset",
   "FailedToDeletePlayset": "Nepodařilo se odstranit playset",
+  "ExternalLinkTitle": "Open external link",
+  "ExternalLinkWarning": "This link leads to {0}, a website outside of Paradox Mods and Skyve. Only continue if you trust this website.",
+  "ExternalLinkQuestion": "Do you want to open it?",
   "FailedToUpdatePlayset": "Nepodařilo se aktualizovat playset",
   "ImportFromLink": "Importovat playset pomocí ID playsetu",
   "PastePlaysetId": "Zadejte ID nebo odkaz sady, kterou chcete importovat",
@@ -723,5 +726,11 @@
   "SubscribedPlayset": "Odebíraná sada",
   "ExportPlayset": "Exportovat sadu",
   "PlaysetSharedSuccessfully": "Vaše sada byla úspěšně sdílena.",
-  "FailedToSharePlayset": "Sdílení vaší sady se nezdařilo. Zkuste to prosím znovu později."
+  "FailedToSharePlayset": "Sdílení vaší sady se nezdařilo. Zkuste to prosím znovu později.",
+  "WorkshopTagsHint": "Click a tag to include it, click again to exclude it",
+  "WorkshopFeed": "Feed",
+  "WorkshopFeed_All": "All mods",
+  "WorkshopFeed_FollowedCreators": "By followed creators",
+  "IncludeCreditedMods": "Include credited mods",
+  "IncludeCreditedMods_Tip": "Also show the mods this creator is credited on as a collaborator"
 }

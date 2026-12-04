@@ -450,6 +450,9 @@
   "CopyPlaysetLink": "Kopirajte ID ovog seta",
   "FailedToUploadPlayset": "Nije uspelo otpremanje vašeg seta",
   "FailedToDeletePlayset": "Nije uspelo brisanje vašeg seta",
+  "ExternalLinkTitle": "Open external link",
+  "ExternalLinkWarning": "This link leads to {0}, a website outside of Paradox Mods and Skyve. Only continue if you trust this website.",
+  "ExternalLinkQuestion": "Do you want to open it?",
   "FailedToUpdatePlayset": "Nije uspelo ažuriranje vašeg seta",
   "ImportFromLink": "Uvezi set koristeći ID seta",
   "PastePlaysetId": "Unesite ID ili link plejseta koji želite da uvezete",
@@ -723,5 +726,11 @@
   "SubscribedPlayset": "Pretplaćeni plejset",
   "ExportPlayset": "Izvezi plejset",
   "PlaysetSharedSuccessfully": "Vaš plejset je uspešno podeljen.",
-  "FailedToSharePlayset": "Deljenje vašeg plejseta nije uspelo. Pokušajte ponovo kasnije."
+  "FailedToSharePlayset": "Deljenje vašeg plejseta nije uspelo. Pokušajte ponovo kasnije.",
+  "WorkshopTagsHint": "Click a tag to include it, click again to exclude it",
+  "WorkshopFeed": "Feed",
+  "WorkshopFeed_All": "All mods",
+  "WorkshopFeed_FollowedCreators": "By followed creators",
+  "IncludeCreditedMods": "Include credited mods",
+  "IncludeCreditedMods_Tip": "Also show the mods this creator is credited on as a collaborator"
 }
