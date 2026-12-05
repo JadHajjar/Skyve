@@ -7,14 +7,14 @@
   "Note": "Note",
   "NoteInfo": "Information supplémentaire à afficher pour le mod",
   "BlackListName": "Liste noire par nom",
-  "BlackListId": "Liste Noire par ID",
-  "GlobalTagsInfo": "Tags que tous les joueurs verront dans l'appli",
+  "BlackListId": "Liste noire par ID",
+  "GlobalTagsInfo": "Tags que tous les joueurs verront dans l’appli",
   "Links": "Liens",
   "StatusesCount": "Statuts ({0})",
   "InteractionCount": "Interactions ({0})",
   "AddStatus": "Ajouter un statut",
   "AddInteraction": "Ajouter une interaction",
-  "NotReviewed": "En attente d'évaluation",
+  "NotReviewed": "En attente d’évaluation",
   "Stable": "Stable",
   "StableNoNewFeatures": "Stable, seulement des mises à jour de correction de bug",
   "StableNoFutureUpdates": "Stable, plus aucune mise à jour",
@@ -23,12 +23,12 @@
   "BrokenFromPatch": "Dysfonctionnel depuis le dernier patch",
   "BrokenFromNewVersion": "Dysfonctionnel depuis sa dernière version",
   "NumerousReports": "A plusieurs signalements",
-  "NotEnoughInformation": "Pas assez d'information",
-  "HasIssues": "Possède des problèmes",
+  "NotEnoughInformation": "Pas assez d’information",
+  "HasIssues": "A des problèmes",
   "Broken": "Cassé",
   "Incompatible": "Incompatible",
   "CityBuilding": "Construction de villes",
-  "AssetCreation": "Création d'assets",
+  "AssetCreation": "Création d’assets",
   "MapCreation": "Création de carte",
   "Deprecated": "Obsolète",
   "Reupload": "Remise en ligne",
@@ -36,7 +36,7 @@
   "SavesCantLoadWithoutIt": "Chargement des sauvegardes impossible sans cela",
   "TestVersion": "Version test",
   "DependencyMod": "Mod de dépendance",
-  "SourceCodeNotAvailable": "Le code source n'est pas disponible",
+  "SourceCodeNotAvailable": "Le code source n’est pas disponible",
   "MusicCanBeCopyrighted": "La musique incluse peut être protégée par copyright",
   "IncompleteDescription": "Description incomplète",
   "Successor": "Successeur de ..",
@@ -48,149 +48,149 @@
   "CausesIssuesWith": "Provoque des problèmes avec ..",
   "OptionalPackages": "A des paquets optionnels ..",
   "RequiredPackages": "Requiert ..",
-  "StatusType": "Statut type",
-  "InteractionType": "Type d'interaction",
+  "StatusType": "Type de statut",
+  "InteractionType": "Type d’interaction",
   "MissingDependency": "Dépendance manquante",
   "Caution": "Attention",
   "CautionWhenUsing": "Attention lors de son utilisation",
   "Warning": "Avertissement",
   "AttentionRequired": "Attention requise",
-  "ActionRequired": "Action Nécessaire",
+  "ActionRequired": "Action nécessaire",
   "Obsolete": "Obsolète",
-  "Website": "Site Web",
+  "Website": "Site web",
   "Donation": "Faire un don",
   "ManageCompatibilityData": "Gestion de la compatibilité",
   "YourPackages": "Gérer vos mods",
   "AddPackages": "Ajouter des paquets",
-  "ConfirmEndSession": "Êtes-vous sûr de vouloir quitter la session en cours ?",
+  "ConfirmEndSession": "Êtes-vous sûr de vouloir quitter la session en cours ?",
   "CrDataLoadFailed": "Échec du chargement des données, veuillez réessayer plus tard",
   "AddGlobalTag": "Ajouter un tag global",
   "ReuseData": "Réutiliser les données précédentes",
-  "ReuseData_Tip": "Réutilise les données de compatibilité de votre dernier paquet enregistré pour celui-ci.\nMaintenez Maj enfoncé pour appliquer et continuer",
+  "ReuseData_Tip": "Réutilise les données de compatibilité de votre dernier paquet enregistré pour celui-ci.\r\nMaintenez Maj enfoncé pour appliquer et continuer",
   "PleaseReviewTheStability": "Veuillez vérifier la stabilité de ce paquet avant de sauvegarder.",
-  "PleaseReviewPackageStatuses": "Veuillez vérifier les statuts de ce paquet avant de sauvegarder.\nCertains ont un type de statut invalide.",
-  "PleaseReviewPackageInteractions": "Veuillez vérifier les Interactions de ce paquet avant de sauvegarder.\nCertains ont un type d'interaction invalide ou n'ont pas de paquet lié.",
+  "PleaseReviewPackageStatuses": "Veuillez vérifier les statuts de ce paquet avant de sauvegarder.\r\nCertains ont un type de statut invalide.",
+  "PleaseReviewPackageInteractions": "Veuillez vérifier les interactions de ce paquet avant de sauvegarder.\r\nCertaines ont un type d’interaction invalide ou n’ont pas de paquet lié.",
   "PleaseReviewPackageUsage": "Veuillez sélectionner une utilisation valide pour ce paquet.",
   "Interaction_Alternative": {
-    "One": "'{1}' peut être utilisé comme alternative à '{0}'.",
-    "Plural": "Un des paquets suivants peut être utilisé comme alternative à '{0}'."
+    "One": "« {1} » peut être utilisé comme alternative à « {0} ».",
+    "Plural": "Un des paquets suivants peut être utilisé comme alternative à « {0} »."
   },
   "Interaction_SameFunctionality": {
-    "One": "'{0}' et '{1}' ont les mêmes fonctionnalités.",
-    "Plural": "'{0}' et les paquets suivants ont les mêmes fonctionnalités."
+    "One": "« {0} » et « {1} » ont les mêmes fonctionnalités.",
+    "Plural": "« {0} » et les paquets suivants ont les mêmes fonctionnalités."
   },
   "Interaction_IncompatibleWith": {
-    "One": "'{0}' et '{1}' ne sont pas compatibles l'un avec l'autre.",
-    "Plural": "'{0}' n'est pas compatible avec les paquets suivants."
+    "One": "« {0} » et « {1} » ne sont pas compatibles l’un avec l’autre.",
+    "Plural": "« {0} » n’est pas compatible avec les paquets suivants."
   },
   "Interaction_CausesIssuesWith": {
-    "One": "'{0}' peut causer des problèmes lorsqu'il est utilisé avec '{1}'.",
-    "Plural": "'{0}' peut causer des problèmes lorsqu'il est utilisé avec les mods suivants."
+    "One": "« {0} » peut causer des problèmes lorsqu’il est utilisé avec « {1} ».",
+    "Plural": "« {0} » peut causer des problèmes lorsqu’il est utilisé avec les mods suivants."
   },
   "Interaction_RequiredPackages": {
-    "One": "Il vous manque un paquet requis pour '{0}'.",
-    "Plural": "Il vous manque les paquets requis suivants pour '{0}'."
+    "One": "Il vous manque un paquet requis pour « {0} ».",
+    "Plural": "Il vous manque les paquets requis suivants pour « {0} »."
   },
   "Interaction_OptionalPackages": {
-    "One": "Il vous manque un paquet optionnel pour '{0}'.",
-    "Plural": "Il vous manque les paquets optionnels suivants pour '{0}'."
+    "One": "Il vous manque un paquet optionnel pour « {0} ».",
+    "Plural": "Il vous manque les paquets optionnels suivants pour « {0} »."
   },
   "Interaction_SucceededBy": {
-    "One": "'{0}' est succédé par '{1}'.",
-    "Plural": "'{0}' est succédé par l'un des paquets suivants."
+    "One": "« {0} » a pour successeur « {1} ».",
+    "Plural": "« {0} » a pour successeur l’un des paquets suivants."
   },
   "Interaction_LoadAfter": {
-    "One": "'{0}' chargera juste après '{1}'.",
-    "Plural": "'{0}' chargera juste après les paquets suivants."
+    "One": "« {0} » chargera juste après « {1} ».",
+    "Plural": "« {0} » chargera juste après les paquets suivants."
   },
   "Interaction_RequiredItem": {
-    "One": "\"{0}\" est requis pour \"{1}\".",
-    "Plural": "\"{0}\" est requis pour les paquets suivants."
+    "One": "« {0} » est requis pour « {1} ».",
+    "Plural": "« {0} » est requis pour les paquets suivants."
   },
-  "Interaction_Identical": "Les versions suivantes sont des multiples du même mod.\nLes utiliser en même temps causera des conflits.",
-  "Status_Succeeded": "'{0}' est succédé par '{1}', et vous utilisez déjà '{1}'. Vous n'avez plus besoin de '{0}'.",
-  "Status_Deprecated": "'{0}' est obsolète, il n'est plus supporté par son auteur.",
-  "Status_AutoDeprecated": "'{0} n'a pas été mis à jour depuis longtemps.",
+  "Interaction_Identical": "Les éléments suivants sont plusieurs versions du même mod.\r\nLes utiliser en même temps causera des conflits.",
+  "Status_Succeeded": "« {0} » a pour successeur « {1} », et vous utilisez déjà « {1} ». Vous n’avez plus besoin de « {0} ».",
+  "Status_Deprecated": "« {0} » est obsolète, il n’est plus supporté par son auteur.",
+  "Status_AutoDeprecated": "« {0} » n’a pas été mis à jour depuis longtemps.",
   "Status_Reupload": {
-    "Zero": "'{0}' est une re-mise en ligne d'un paquet original.",
-    "One": "'{0}' est une re-mise en ligne de '{1}'."
+    "Zero": "« {0} » est une remise en ligne d’un paquet original.",
+    "One": "« {0} » est une remise en ligne de « {1} »."
   },
-  "Status_CausesIssues": "'{0}' est connu pour causer des problèmes avec le jeu.",
+  "Status_CausesIssues": "« {0} » est connu pour causer des problèmes avec le jeu.",
   "Status_SavesCantLoadWithoutIt": {
-    "Zero": "Après avoir sauvegardé votre ville avec '{0}' d'activé, vous ne serez plus capable de charger cette sauvegarde sans '{0}' d'activé.",
-    "One": "Après avoir sauvegardé votre ville avec '{0}' d'activé, vous ne serez plus capable de charger cette sauvegarde sans '{0}' d'activé.\n\nUtilisez '{1}' pour récupérer votre sauvegarde si besoin. Lisez la description du workshop pour plus d'informations."
+    "Zero": "Après avoir sauvegardé votre ville avec « {0} » d’activé, vous ne serez plus capable de charger cette sauvegarde sans « {0} » d’activé.",
+    "One": "Après avoir sauvegardé votre ville avec « {0} » d’activé, vous ne serez plus capable de charger cette sauvegarde sans « {0} » d’activé.\r\n\r\nUtilisez « {1} » pour récupérer votre sauvegarde si besoin. Lisez sa description sur le Workshop pour plus d’informations."
   },
   "Status_TestVersion": {
-    "Zero": "Ceci est une version de test ; gardez en mémoire que les versions de test (ainsi que leurs mises à jour intempestives) peuvent causer des problèmes inattendus.",
-    "One": "Ceci est une version test de '{1}'. \nSachez que les mises à jour de celui-ci peuvent causes des problèmes inattendus."
+    "Zero": "Ceci est une version de test ; gardez en mémoire que les versions de test des mods peuvent causer des problèmes et que ses mises à jour peuvent provoquer des erreurs inattendues.",
+    "One": "Ceci est une version test de « {1} ».\r\nSachez que les mises à jour de celui-ci peuvent causer des problèmes inattendus."
   },
   "Status_MissingDlc": {
     "One": "Il vous manque un DLC pour utiliser ce paquet.",
     "Plural": "Il vous manque les DLC suivants pour utiliser ce paquet."
   },
   "Status_DependencyMod": "Ceci est un mod de dépendance, mais il ne semble pas que vous utilisiez un paquet qui le requiert.",
-  "Status_SourceCodeNotAvailable": "Le code source de ce mod n'est pas disponible. Vous ne devriez pas l'utiliser à moins que vous ne fassiez confiance à son auteur.",
+  "Status_SourceCodeNotAvailable": "Le code source de ce mod n’est pas disponible. Vous ne devriez pas l’utiliser à moins que vous ne fassiez confiance à son auteur.",
   "SourceAvailable": "Le code source est disponible",
   "StandardMod": "Mod Standard",
-  "Status_MusicCanBeCopyrighted": "La musique de ce pack peut être protégée par copyright. Il est préférable de ne pas l'utiliser en streaming.",
-  "Status_IncompleteDescription": "La description dans le Workshop de ce mod est trop courte. Vous ne devriez pas l'utiliser à moins que vous ne fassiez confiance à son auteur.",
-  "Status_SourceAvailable": "Ce paquet n'avertira pas en cas de code source manquant.",
-  "Status_StandardMod": "Ce paquet sera ignoré lors de l'analyse des mods pour la résolution des problèmes.",
+  "Status_MusicCanBeCopyrighted": "La musique de ce pack peut être protégée par copyright. Il est préférable de ne pas l’utiliser en streaming.",
+  "Status_IncompleteDescription": "La description dans le Workshop de ce mod est trop courte. Vous ne devriez pas l’utiliser à moins que vous ne fassiez confiance à son auteur.",
+  "Status_SourceAvailable": "Ce paquet n’avertira pas en cas de code source manquant.",
+  "Status_StandardMod": "Ce paquet sera ignoré lors de l’analyse des mods pour la résolution des problèmes.",
   "OutputText": "Résultat attendu",
-  "Stability_AssetNotReviewed": "'{0}' n’a pas encore été évalué.\n\nLes informations de compatibilité peuvent ne pas être exactes ; cependant, les assets sont généralement stables.",
-  "Stability_NotReviewed": "'{0}' n'a pas encore été évalué.\n\nLes informations de compatibilité peuvent ne pas être exactes.",
-  "Stability_Stable": "\"{0}\" est stable. Son auteur continue à travailler dessus et à le mettre à jour.",
-  "Stability_StableNoNewFeatures": "'{0}' est stable, mais l'auteur ne publiera plus de mises à jour de fonctionnalités.\nIl le mettra cependant à jour en cas de nouveaux bugs.",
-  "Stability_StableNoFutureUpdates": "'{0}' est stable, cependant son auteur ne le supporte plus, des mises à jour futures ou corrections de bug sont peu probable.",
+  "Stability_AssetNotReviewed": "« {0} » n’a pas encore été évalué.\r\nLes informations de compatibilité peuvent ne pas être exactes ; cependant, les assets sont généralement stables.",
+  "Stability_NotReviewed": "« {0} » n’a pas encore été évalué.\r\nLes informations de compatibilité peuvent ne pas être exactes.",
+  "Stability_Stable": "« {0} » est stable. Son auteur continue à travailler dessus et à le mettre à jour.",
+  "Stability_StableNoNewFeatures": "« {0} » est stable, mais l’auteur ne publiera plus de mises à jour de fonctionnalités.\r\nIl le mettra cependant à jour en cas de nouveaux bugs.",
+  "Stability_StableNoFutureUpdates": "« {0} » est stable, cependant son auteur ne le supporte plus, des mises à jour futures ou corrections de bug sont peu probables.",
   "Stability_CautionWhenUsing": "",
-  "Stability_HasIssuesNoFutureUpdates": "'{0}' peut causer des problèmes, et son auteur ne le supporte plus, des mises à jour futures ou corrections de bug sont peu probables.",
-  "Stability_BreaksOnPatch": "'{0}' est très susceptible de ne plus fonctionner après la sortie d'une nouvelle mise à jour.",
-  "Stability_NotEnoughInformation": "Il n'y a pas assez d'informations pour vérifier correctement '{0}'.",
-  "Stability_HasIssues": "'{0}' peut causer des problèmes, veuillez l'utiliser prudemment.",
-  "Stability_Broken": "'{0}' est cassé.\nCelui-ci est connu pour faire planter le jeu ou juste ne pas fonctionner.",
-  "Stability_Incompatible": "'{0}' est marqué comme incompatible avec la version actuelle de votre jeu.\nUtilisez-le avec attention ou désactivez-le en attendant qu'il soit mis à jour.",
-  "Stability_AssetIncompatible": "« {0} » est marqué comme n’étant pas compatible avec votre version du jeu.\nCependant, les assets sont rarement cassés avec les mises à jour, vous ne rencontrerez probablement pas de problème.",
-  "Stability_Local": "Ceci est une version locale du mod '{0}'.\n\nBien que les versions locales soient généralement utilisées à des fins de test, il n’est pas recommandé de rester sur la version locale d’un mod.",
-  "Stability_BrokenFromNewVersion": "\"{1}\" ne fonctionne plus après sa dernière mise à jour {0}. Veuillez patienter jusqu'à ce qu'il soit mis à jour avant de l'utiliser.\nEn attendant, vous devriez le désactiver.",
-  "Stability_BrokenFromNewVersionSafe": "\"{1}\" ne fonctionne plus après sa dernière mise à jour {0}. Veuillez patienter jusqu'à ce qu'il soit mis à jour avant de l'utiliser.",
-  "Stability_BrokenFromPatch": "'{1}' a été cassé par la mise à jour {0} du jeu. Veuillez attendre qu'il soit mis à jour avant de l'utiliser.\nEn attendant, vous devriez le désactiver.",
-  "Stability_BrokenFromPatchSafe": "'{1}' a cessé de fonctionner après le patch {0} du jeu. Veuillez attendre qu'il soit mis à jour avant de l'utiliser.",
-  "Stability_BrokenFromPatchUpdated": "'{1}' a été cassé par la mise à jour {0} du jeu. Mais il a été mis à jour récemment et peut être à nouveau compatible.",
-  "Stability_NumerousReports": "Plusieurs rapports ont été envoyés pour '{0}' est sont en cours de traitement. La prudence est de mise pendant que le problème est en cours d’investigation.",
-  "Stability_Obsolete": "'{0}' est obsolète : son utilisation n’est plus nécessaire, ou est redondant depuis une nouvelle version du jeu, ou d’autres mods plus récents apportent les mêmes fonctionnalités.",
+  "Stability_HasIssuesNoFutureUpdates": "« {0} » peut causer des problèmes, et son auteur ne le supporte plus, des mises à jour futures ou corrections de bug sont peu probables.",
+  "Stability_BreaksOnPatch": "« {0} » est très susceptible de ne plus fonctionner après la sortie d’une nouvelle mise à jour.",
+  "Stability_NotEnoughInformation": "Il n’y a pas assez d’informations pour vérifier correctement « {0} ».",
+  "Stability_HasIssues": "« {0} » peut causer des problèmes.\r\nVeuillez l’utiliser prudemment.",
+  "Stability_Broken": "« {0} » est cassé.\r\nCelui-ci est connu pour faire planter le jeu ou juste ne pas fonctionner.",
+  "Stability_Incompatible": "« {0} » est marqué comme incompatible avec la version actuelle de votre jeu.\r\nUtilisez-le avec attention ou désactivez-le en attendant qu’il soit mis à jour.",
+  "Stability_AssetIncompatible": "« {0} » est marqué comme n’étant pas compatible avec votre version du jeu.\r\nCependant, les assets sont rarement cassés avec les mises à jour, vous ne rencontrerez probablement pas de problème.",
+  "Stability_Local": "Ceci est une version locale du mod « {0} ».\r\n\r\nBien que les versions locales soient généralement utilisées à des fins de test, il n’est pas recommandé de rester sur la version locale d’un mod.",
+  "Stability_BrokenFromNewVersion": "« {1} » ne fonctionne plus après sa dernière mise à jour{0}. Veuillez patienter jusqu’à ce qu’il soit mis à jour avant de l’utiliser.\r\nEn attendant, vous devriez le désactiver.",
+  "Stability_BrokenFromNewVersionSafe": "« {1} » ne fonctionne plus après sa dernière mise à jour{0}. Veuillez patienter jusqu’à ce qu’il soit mis à jour avant de l’utiliser.",
+  "Stability_BrokenFromPatch": "« {1} » a été cassé par la mise à jour {0} du jeu. Veuillez attendre qu’il soit mis à jour avant de l’utiliser.\r\nEn attendant, vous devriez le désactiver.",
+  "Stability_BrokenFromPatchSafe": "« {1} » a cessé de fonctionner après le patch {0} du jeu. Veuillez attendre qu’il soit mis à jour avant de l’utiliser.",
+  "Stability_BrokenFromPatchUpdated": "« {1} » a été cassé par la mise à jour {0} du jeu. Mais il a été mis à jour récemment et peut être à nouveau compatible.",
+  "Stability_NumerousReports": "Plusieurs rapports ont été envoyés pour « {0} » et sont en cours de traitement. La prudence est de mise pendant que le problème est en cours d’investigation.",
+  "Stability_Obsolete": "« {0} » est obsolète : son utilisation n’est plus nécessaire, ou est redondante depuis une nouvelle version du jeu, ou d’autres mods plus récents apportent les mêmes fonctionnalités.",
   "Action_NoAction": "",
-  "Action_IncludeThis": "Vous devriez ajouter \"{0}\" à votre playset",
+  "Action_IncludeThis": "Vous devriez ajouter « {0} » à votre playset",
   "Action_IncludeOther": {
-    "One": "Vous devriez ajouter \"{1}\" à votre playset.",
-    "Plural": "Vous devez ajouter les paquets suivants à votre playset."
+    "One": "Vous devriez ajouter « {1} » à votre playset.",
+    "Plural": "Vous devriez ajouter les paquets suivants à votre playset."
   },
-  "Action_RequiresConfiguration": "Veuillez suivre les instructions suivantes :",
+  "Action_RequiresConfiguration": "Veuillez suivre les instructions suivantes :",
   "Action_SelectOne": {
-    "One": "Entre '{0}' et '{1}', vous ne devriez en choisir qu'un seul.",
-    "Plural": "Entre '{0}' et les paquets suivants, vous ne devriez en choisir qu'un seul."
+    "One": "Entre « {0} » et « {1} », vous ne devriez en choisir qu’un seul.",
+    "Plural": "Entre « {0} » et les paquets suivants, vous ne devriez en choisir qu’un seul."
   },
-  "Action_UnsubscribeThis": "Vous devriez complètement retirer \"{0}\" de tous vos playsets.",
+  "Action_UnsubscribeThis": "Vous devriez complètement retirer « {0} » de tous vos playsets.",
   "Action_UnsubscribeOther": {
-    "One": "Vous devriez complètement retirer \"{1}\" de tous vos playsets.",
-    "Plural": "Vous devriez retirer les paquets suivants de tous vos playsets."
+    "One": "Vous devriez complètement retirer « {1} » de tous vos playsets.",
+    "Plural": "Vous devriez complètement retirer les paquets suivants de tous vos playsets."
   },
-  "Action_ExcludeThis": "Vous devriez retirer \"{0}\" de votre playset.",
+  "Action_ExcludeThis": "Vous devriez retirer « {0} » de votre playset.",
   "Action_ExcludeOther": {
-    "One": "Vous devriez retirer \"{1}\" de votre playset.",
+    "One": "Vous devriez retirer « {1} » de votre playset.",
     "Plural": "Vous devriez retirer les paquets suivants de votre playset."
   },
-  "Action_DisableThis": "Vous devriez désactiver \"{0}\".",
+  "Action_DisableThis": "Vous devriez désactiver « {0} ».",
   "Action_DisableOther": {
-    "One": "Vous devriez désactiver \"{1}\".",
+    "One": "Vous devriez désactiver « {1} ».",
     "Plural": "Vous devriez désactiver les paquets suivants."
   },
   "NoAction": "Ne rien faire",
   "RequiresConfiguration": "Nécessite une configuration spécifique",
-  "SelectOne": "Sélectionnez l'un ou l'autre",
+  "SelectOne": "Sélectionnez l’un ou l’autre",
   "UnsubscribeThis": "Se désabonner de ce paquet",
   "UnsubscribeOther": "Se désabonner des paquets liés",
   "Switch": "Basculer vers le paquet lié",
-  "FlippedSwitch": "Utilisez ce paquet",
+  "FlippedSwitch": "Basculer vers ce paquet",
   "IncludeThis": "Inclure ce paquet",
   "IncludeOther": "Inclure les paquets liés",
   "ExcludeThis": "Exclure ce paquet",
@@ -199,10 +199,10 @@
   "DisableOther": "Désactiver les paquets liés",
   "Unsubscribe": "Se désabonner",
   "Action_Switch": {
-    "One": "Vous devriez basculer vers '{1}'.",
+    "One": "Vous devriez basculer vers « {1} ».",
     "Plural": "Vous devriez basculer vers un des paquets suivants."
   },
-  "Action_DoNotAdd": "Vous devriez désactiver '{0}'",
+  "Action_DoNotAdd": "Vous ne devriez pas utiliser « {0} »",
   "NoRequiredDlcs": "Aucun DLC requis",
   "DlcsSelected": {
     "One": "{0} DLC sélectionné",
@@ -217,16 +217,16 @@
   "CRT_Compatibility": "Problèmes de compatibilité",
   "CRT_Alternatives": "Alternatives",
   "CRT_Status": "Statuts",
-  "CRT_Ambiguous": "Ambiguité",
-  "CRT_RequiredItem": "Paquets requis",
-  "CRT_RequestReview": "Voir le statut du signalement",
+  "CRT_Ambiguous": "Ambiguïté",
+  "CRT_RequiredItem": "Paquet requis",
+  "CRT_RequestReview": "Statut de la demande de révision",
   "CRT_Info": "Informations",
   "LastReviewDate": "La dernière révision a eu lieu le {0}",
-  "RequestReviewInfo": "Vous rencontrez des problèmes avec ce paquet ?",
+  "RequestReviewInfo": "Vous rencontrez des problèmes avec ce paquet ?",
   "RequestReview": "Demander une révision",
   "MissingDependencyCount": {
-    "One": "{0} {1} manque des dépendances",
-    "Plural": "{0} {1} sont des dépendances manquantes"
+    "One": "{0} {1} a des dépendances manquantes",
+    "Plural": "{0} {1} ont des dépendances manquantes"
   },
   "CautionCount": "{0} {1} où la prudence est conseillée",
   "WarningCount": "{0} {1} avec un avertissement",
@@ -241,7 +241,7 @@
   "ActionRequiredCount": "{0} {1} où votre action est requise",
   "AttentionRequiredCount": {
     "One": "{0} {1} requiert votre attention",
-    "Plural": "{0} {1} requiert votre attention"
+    "Plural": "{0} {1} requièrent votre attention"
   },
   "ExcludeCount": {
     "One": "{0} {1} devrait être exclu",
@@ -250,44 +250,44 @@
   "UnsubscribeCount": "{0} {1} dont vous devriez vous désabonner",
   "SwitchCount": {
     "One": "{0} {1} nécessite de passer à un autre",
-    "Plural": "{0} {1} nécessite de passer à un autre"
+    "Plural": "{0} {1} nécessitent de passer à un autre"
   },
   "RequiredItemCount": {
-    "One": "{0} {1} est requis mais n'est pas activé",
+    "One": "{0} {1} est requis mais n’est pas activé",
     "Plural": "{0} {1} sont requis mais ne sont pas activés"
   },
   "PackageType": "Type de paquet",
   "GenericPackage": "Paquet générique",
   "MusicPack": "Pack de musique",
   "ThemeMix": "Mélange de thème",
-  "ContentPackage": "Pack Contenu/Asset",
+  "ContentPackage": "Pack contenu/asset",
   "VisualMod": "Mod visuel/graphique",
   "SimulationMod": "Mod de simulation",
   "IMTMarkings": "Marquages IMT",
-  "RenderItPreset": "Préréglage de Render It!",
+  "RenderItPreset": "Préréglage de Render It !",
   "POFont": "Police / Module de Procedural Objects",
   "NameList": "Liste de noms / Traductions du jeu",
   "MapSavegame": {
     "One": "Carte / Sauvegarde",
     "Plural": "Cartes et sauvegardes"
   },
-  "PackageType_MusicPack": "Pack pour la radio en jeu",
-  "PackageType_ContentPackage": "Pack de contenu qui contient des ressources ou des fichiers, tels que des modèles, des textures ou des prefabs, et n’inclut pas de code ou de scripts qui modifient le comportement du jeu.",
-  "PackageType_VisualMod": "Modifications visuelles/UI ou thèmes de textures pour la map.",
+  "PackageType_MusicPack": "Pack de musique pour la radio en jeu.",
+  "PackageType_ContentPackage": "Pack de contenu qui contient des assets ou des fichiers, tels que des modèles, des textures ou des prefabs, et n’inclut pas de code ou de scripts qui modifient le comportement du jeu.",
+  "PackageType_VisualMod": "Modifications visuelles/UI ou thèmes de textures pour la carte.",
   "PackageType_SimulationMod": "Mod de simulation qui modifie directement le gameplay du jeu.",
   "PackageType_NameList": "Traductions supplémentaires pour le jeu ou liste de noms (de villes, de voies, de cims, etc).",
-  "PackageType_MapSavegame": "Map ou sauvegarde.",
-  "ApplyChangedBeforeExit": "Vous avez des modifications non enregistrées.\n\nVoulez-vous appliquer ces modifications avant de continuer ?",
-  "AuthorRetired": "L'auteur de {0}, {1}, a pris sa retraite ou est inactif depuis longtemps.\n\nLes mises à jour futures et la stabilité de leurs paquets ne sont pas garanties.",
-  "AuthorMalicious": "L'auteur de {0}, {1} est connu pour être malveillant et/ou pour avoir inclus des contenus nuisibles comme des virus dans leurs paquets.",
-  "ReviewRequests": "Examiner les demandes",
+  "PackageType_MapSavegame": "Carte ou sauvegarde.",
+  "ApplyChangedBeforeExit": "Vous avez des modifications non enregistrées.\r\n\r\nVoulez-vous appliquer ces modifications avant de continuer ?",
+  "AuthorRetired": "L’auteur de {0}, {1}, a pris sa retraite ou est inactif depuis longtemps.\r\n\r\nLes mises à jour futures et la stabilité de ses paquets ne sont pas garanties.",
+  "AuthorMalicious": "L’auteur de {0}, {1}, est connu pour être malveillant et/ou pour avoir inclus des contenus nuisibles comme des virus dans ses paquets.",
+  "ReviewRequests": "Demandes de révision",
   "ApplyRequestedChanges": "Appliquer les changements demandés",
   "ManagePackage": "Gérer le paquet",
   "Banned": "Banni",
   "NoIssues": "Pas de problèmes",
   "RequestReviewDisclaimer": "*Votre ID de compte et vos logs seront envoyés avec votre demande",
-  "ScenarioMaking": "Création de Scénario",
-  "ThemeMaking": "Création de Thème",
+  "ScenarioMaking": "Création de scénario",
+  "ThemeMaking": "Création de thème",
   "OtherCompatibilityWarnings": {
     "One": "Ce paquet a un autre avertissement de compatibilité",
     "Plural": "Ce paquet a {0} autres avertissements de compatibilité"
@@ -297,27 +297,27 @@
     "Plural": "Supprimer ces demandes"
   },
   "ViewRequest": "Voir la demande",
-  "RequiredItem": "Paquets requis",
+  "RequiredItem": "Paquet requis",
   "ApplyAllActions": "Appliquer toutes les actions recommandées",
   "SnoozeAll": "Ignorer tous les problèmes",
-  "SnoozeAllFiltered": "Répéter tous les tickets filtrés",
+  "SnoozeAllFiltered": "Ignorer tous les problèmes filtrés",
   "LinkedPackages": "Paquets liés",
   "NoTags": "Aucun tag",
   "NoLinks": "Aucun lien",
   "NoPackages": "Aucun paquet",
   "HideReviewedPackages": "Masquer les mods révisés",
-  "ApplyRecommendedAction": "Appliquer toutes les actions recommandées",
+  "ApplyRecommendedAction": "Appliquer l’action recommandée",
   "AddMeaningfulNote": "Ajoutez une description de ce qui pose problème avec ce paquet.",
-  "EditHistory": "Éditer l’historique",
+  "EditHistory": "Historique des modifications",
   "EditNote": "Éditer la note",
   "EditNoteInfo": "Laissez une note pour informer d’autres gestionnaires.",
-  "RequestReviewUpdate": "Envoyer une demande de révision.",
+  "RequestReviewUpdate": "Envoyer une nouvelle demande de révision.",
   "LastReview": "Dernière révision",
   "ActiveReviewRequests": "Demandes de révision actives",
   "ActiveReportsCount": {
     "Zero": "Pas de demandes de révision actives",
     "One": "Une demande de révision active",
-    "Plural": "{0} demandes de révision active"
+    "Plural": "{0} demandes de révision actives"
   },
   "SavegameEffect": "Effet sur les sauvegardes après suppression",
   "LocalMod": "Mod local",
@@ -328,7 +328,7 @@
   "BreaksSave": "Corrompt les sauvegardes lorsqu’il est retiré",
   "HarmlessBut": "Sans danger, mais ..",
   "SavegameEffect_None": "Ce mod peut être retiré sans problème.",
-  "SavegameEffect_AssetsRemain": "La suppression des assets laissera une boîte grise là où ces assets étaient placés dans votre ville. Vous devrez vous débarasser de ces objets obsolètes pour éviter tout effet secondaire.",
+  "SavegameEffect_AssetsRemain": "La suppression des assets laissera une boîte grise là où ces assets étaient placés dans votre ville. Vous devrez vous débarrasser de ces objets obsolètes pour éviter tout effet secondaire.",
   "SavegameEffect_EffectsLinger": "Supprimer ce mod ne supprimera pas ses effets de votre partie.",
   "SavegameEffect_RequiresManualAction": "La suppression de ce mod nécessite des étapes supplémentaires pour le retirer proprement de votre sauvegarde.",
   "SavegameEffect_BreaksSave": "Supprimer ce mod va corrompre toute partie dans laquelle il est utilisé. Assurez-vous de créer des sauvegardes de votre ville avant de l’utiliser.",
@@ -338,14 +338,14 @@
   "ChooseWhatToRequest": "Choisissez comment envoyer votre demande",
   "ReportIssue": "Signaler un problème",
   "AddInfo": "Ajouter des informations manquantes",
-  "ReportIssueDesc": "Informez-nous ainsi que les autres joueurs qu’il y a un problème avec ce mod.\n\n\nOu faites-nous savoir que vous souhaitez une nouvelle évaluation de ce mod.",
-  "AddInfoDesc": "Ajouter des informations de compatibilité manquantes au mod.\n\n\nExpliquez tout problème lié à ce mod.",
+  "ReportIssueDesc": "Informez-nous ainsi que les autres joueurs qu’il y a un problème avec ce mod.\r\n\r\nOu faites-nous savoir que vous souhaitez une nouvelle évaluation de ce mod.",
+  "AddInfoDesc": "Ajouter des informations de compatibilité manquantes au mod.\r\n\r\nExpliquez tout problème lié à ce mod.",
   "Log Report": "Rapport de logs",
   "Proposed Changes": "Modifications proposées",
   "SendSavegameInfo": "Vous pouvez éventuellement attacher votre sauvegarde pour nous aider à mieux enquêter sur le problème",
   "YourLogReportInfo": "envoyé avec votre demande",
   "PackageActiveReviewRequest": {
-    "One": "'{0}' a des demandes de révision actives.",
-    "Plural": "{0} {1} a des demandes de révision actives."
+    "One": "« {0} » a des demandes de révision actives.",
+    "Plural": "{0} {1} ont des demandes de révision actives."
   }
 }
