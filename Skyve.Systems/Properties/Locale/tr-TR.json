@@ -450,6 +450,9 @@
   "CopyPlaysetLink": "Bu oyun setinin ID'sini kopyala",
   "FailedToUploadPlayset": "Oyun setinizin yüklenmesi başarısız oldu",
   "FailedToDeletePlayset": "Oyun setinizin silinmesi başarısız oldu",
+  "ExternalLinkTitle": "Harici bağlantıyı aç",
+  "ExternalLinkWarning": "Bu bağlantı, Paradox Mods ve Skyve haricindeki bir web sitesi olan {0} adresine yönlendirir. Yalnızca bu web sitesine güveniyorsanız devam edin.",
+  "ExternalLinkQuestion": "Onu açmak istiyor musun?",
   "FailedToUpdatePlayset": "Oyun setinizin güncellemesi başarısız oldu",
   "ImportFromLink": "Bir oyun setini, oyun seti ID'sini kullarak içe aktar",
   "PastePlaysetId": "İçe aktarılacak oyun setinin ID veya bağlantısını girin",
@@ -723,5 +726,11 @@
   "SubscribedPlayset": "Abone olunan set",
   "ExportPlayset": "Oyun Setini Dışa Aktar",
   "PlaysetSharedSuccessfully": "Oyun setiniz basarıyla paylasıldı",
-  "FailedToSharePlayset": "Oyun setiniz paylaşılamadı. Lütfen daha sonra tekrar deneyin."
+  "FailedToSharePlayset": "Oyun setiniz paylaşılamadı. Lütfen daha sonra tekrar deneyin.",
+  "WorkshopTagsHint": "Bir etiketi dahil etmek için üzerine tıklayın, hariç tutmak için tekrar tıklayın",
+  "WorkshopFeed": "Akış",
+  "WorkshopFeed_All": "Tüm modlar",
+  "WorkshopFeed_FollowedCreators": "Takip edilen içerik üreticileri tarafından",
+  "IncludeCreditedMods": "İsmi belirtilen modları dahil et",
+  "IncludeCreditedMods_Tip": "Ayrıca, bu içerik oluşturucunun iş birliği yapan kişi olarak yer aldığı modları da gösterin"
 }

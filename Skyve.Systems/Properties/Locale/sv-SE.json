@@ -450,6 +450,9 @@
   "CopyPlaysetLink": "Kopiera denna speluppsättnings ID",
   "FailedToUploadPlayset": "Det gick inte att ladda upp din speluppsättning",
   "FailedToDeletePlayset": "Det gick inte att ta bort din speluppsättning",
+  "ExternalLinkTitle": "Open external link",
+  "ExternalLinkWarning": "This link leads to {0}, a website outside of Paradox Mods and Skyve. Only continue if you trust this website.",
+  "ExternalLinkQuestion": "Do you want to open it?",
   "FailedToUpdatePlayset": "Det gick inte att uppdatera din speluppställning",
   "ImportFromLink": "Importera en profil med hjälp av profil-ID",
   "PastePlaysetId": "Ange ID:t eller länken till den speluppsättning du vill importera",
@@ -723,5 +726,11 @@
   "SubscribedPlayset": "Prenumererad speluppsättning",
   "ExportPlayset": "Exportera speluppsättning",
   "PlaysetSharedSuccessfully": "Din speluppsättning har delats.",
-  "FailedToSharePlayset": "Det gick inte att dela din speluppsättning. Försök igen senare."
+  "FailedToSharePlayset": "Det gick inte att dela din speluppsättning. Försök igen senare.",
+  "WorkshopTagsHint": "Click a tag to include it, click again to exclude it",
+  "WorkshopFeed": "Feed",
+  "WorkshopFeed_All": "All mods",
+  "WorkshopFeed_FollowedCreators": "By followed creators",
+  "IncludeCreditedMods": "Include credited mods",
+  "IncludeCreditedMods_Tip": "Also show the mods this creator is credited on as a collaborator"
 }
