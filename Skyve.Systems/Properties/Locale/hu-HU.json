@@ -450,6 +450,9 @@
   "CopyPlaysetLink": "Másolja ki a profil azonosítóját",
   "FailedToUploadPlayset": "Nem sikerült feltölteni a profilt",
   "FailedToDeletePlayset": "Nem sikerült törölni a profilodat",
+  "ExternalLinkTitle": "Open external link",
+  "ExternalLinkWarning": "This link leads to {0}, a website outside of Paradox Mods and Skyve. Only continue if you trust this website.",
+  "ExternalLinkQuestion": "Do you want to open it?",
   "FailedToUpdatePlayset": "Nem sikerült frissíteni a profilodat",
   "ImportFromLink": "Profil importálása profilazonosító használatával",
   "PastePlaysetId": "Add meg az importálni kívánt playset azonosítóját vagy hivatkozását",
@@ -723,5 +726,11 @@
   "SubscribedPlayset": "Feliratkozott playset",
   "ExportPlayset": "Playset exportálása",
   "PlaysetSharedSuccessfully": "A playseted sikeresen megosztva.",
-  "FailedToSharePlayset": "A playset megosztása nem sikerült. Kérjük, próbáld újra később."
+  "FailedToSharePlayset": "A playset megosztása nem sikerült. Kérjük, próbáld újra később.",
+  "WorkshopTagsHint": "Click a tag to include it, click again to exclude it",
+  "WorkshopFeed": "Feed",
+  "WorkshopFeed_All": "All mods",
+  "WorkshopFeed_FollowedCreators": "By followed creators",
+  "IncludeCreditedMods": "Include credited mods",
+  "IncludeCreditedMods_Tip": "Also show the mods this creator is credited on as a collaborator"
 }

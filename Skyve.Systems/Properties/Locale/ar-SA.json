@@ -450,6 +450,9 @@
   "CopyPlaysetLink": "نسخ معرف هذا المشغل",
   "FailedToUploadPlayset": "فشل تحميل مجموعة التشغيل الخاصة بك",
   "FailedToDeletePlayset": "فشل حذف مجموعة التشغيل الخاصة بك",
+  "ExternalLinkTitle": "Open external link",
+  "ExternalLinkWarning": "This link leads to {0}, a website outside of Paradox Mods and Skyve. Only continue if you trust this website.",
+  "ExternalLinkQuestion": "Do you want to open it?",
   "FailedToUpdatePlayset": "فشل تحديث مجموعة التشغيل الخاصة بك",
   "ImportFromLink": "استيراد ملف تعريف باستخدام معرّف ملف التعريف",
   "PastePlaysetId": "أدخل المعرّف أو الرابط الخاص بالمجموعة التي تريد استيرادها",
@@ -723,5 +726,11 @@
   "SubscribedPlayset": "مجموعة مشترَك بها",
   "ExportPlayset": "تصدير المجموعة",
   "PlaysetSharedSuccessfully": "تمت مشاركة مجموعتك بنجاح.",
-  "FailedToSharePlayset": "فشلت مشاركة مجموعتك. الرجاء المحاولة مرة أخرى لاحقاً."
+  "FailedToSharePlayset": "فشلت مشاركة مجموعتك. الرجاء المحاولة مرة أخرى لاحقاً.",
+  "WorkshopTagsHint": "Click a tag to include it, click again to exclude it",
+  "WorkshopFeed": "Feed",
+  "WorkshopFeed_All": "All mods",
+  "WorkshopFeed_FollowedCreators": "By followed creators",
+  "IncludeCreditedMods": "Include credited mods",
+  "IncludeCreditedMods_Tip": "Also show the mods this creator is credited on as a collaborator"
 }

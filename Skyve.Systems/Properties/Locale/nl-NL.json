@@ -450,6 +450,9 @@
   "CopyPlaysetLink": "Kopieer het ID van deze playset",
   "FailedToUploadPlayset": "Uploaden van je afspeelset is mislukt",
   "FailedToDeletePlayset": "Verwijderen van de afspeelset is mislukt",
+  "ExternalLinkTitle": "Externe link openen",
+  "ExternalLinkWarning": "Deze link leidt naar {0}, een website buiten Paradox Mods en Skyve. Ga alleen door als u deze website vertrouwt.",
+  "ExternalLinkQuestion": "Wil je de link openen?",
   "FailedToUpdatePlayset": "Update van je afspeelset mislukt",
   "ImportFromLink": "Een profiel importeren met een profiel-ID",
   "PastePlaysetId": "Voer de ID of link in van de playset die je wilt importeren",
@@ -723,5 +726,11 @@
   "SubscribedPlayset": "Geabonneerde playset",
   "ExportPlayset": "Playset exporteren",
   "PlaysetSharedSuccessfully": "Je playset is succesvol gedeeld.",
-  "FailedToSharePlayset": "Het delen van je playset is mislukt. Probeer het later opnieuw."
+  "FailedToSharePlayset": "Het delen van je playset is mislukt. Probeer het later opnieuw.",
+  "WorkshopTagsHint": "Klik op een tag om deze op te nemen, klik er nogmaals op om deze uit te sluiten",
+  "WorkshopFeed": "Feed",
+  "WorkshopFeed_All": "Alle mods",
+  "WorkshopFeed_FollowedCreators": "Door gevolgde makers",
+  "IncludeCreditedMods": "Include credited mods",
+  "IncludeCreditedMods_Tip": "Toon ook de mods waarbij deze maker als medewerker wordt vermeld"
 }

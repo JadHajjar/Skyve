@@ -450,6 +450,9 @@
   "CopyPlaysetLink": "คัดลอก ID ของเพลย์เซ็ตนี้",
   "FailedToUploadPlayset": "ล้มเหลวในการอัปโหลดเพลย์เซ็ตของคุณ",
   "FailedToDeletePlayset": "ล้มเหลวในการลบเพลย์เซ็ตของคุณ",
+  "ExternalLinkTitle": "Open external link",
+  "ExternalLinkWarning": "This link leads to {0}, a website outside of Paradox Mods and Skyve. Only continue if you trust this website.",
+  "ExternalLinkQuestion": "Do you want to open it?",
   "FailedToUpdatePlayset": "ล้มเหลวในการอัปเดตเพลย์เซ็ตของคุณ",
   "ImportFromLink": "นำเข้าเพลย์เซ็ตโดยใช้ ID ของเพลย์เซ็ต",
   "PastePlaysetId": "ป้อน ID หรือลิงก์ของเพลย์เซ็ตที่คุณต้องการนำเข้า",
@@ -723,5 +726,11 @@
   "SubscribedPlayset": "เพลย์เซ็ตที่สมัครรับ",
   "ExportPlayset": "ส่งออกเพลย์เซ็ต",
   "PlaysetSharedSuccessfully": "แชร์เพลย์เซ็ตของคุณสำเร็จแล้ว",
-  "FailedToSharePlayset": "ไม่สามารถแชร์เพลย์เซ็ตของคุณได้ โปรดลองอีกครั้งในภายหลัง"
+  "FailedToSharePlayset": "ไม่สามารถแชร์เพลย์เซ็ตของคุณได้ โปรดลองอีกครั้งในภายหลัง",
+  "WorkshopTagsHint": "Click a tag to include it, click again to exclude it",
+  "WorkshopFeed": "Feed",
+  "WorkshopFeed_All": "All mods",
+  "WorkshopFeed_FollowedCreators": "By followed creators",
+  "IncludeCreditedMods": "Include credited mods",
+  "IncludeCreditedMods_Tip": "Also show the mods this creator is credited on as a collaborator"
 }

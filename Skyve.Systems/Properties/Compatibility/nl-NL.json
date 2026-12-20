@@ -126,7 +126,7 @@
   },
   "Status_MissingDlc": {
     "One": "Je mist de '{0}'-DLC om dit pakket te gebruiken.",
-    "Plural": "Dit is een 'test'-versie van '{1}'.\r\nHoud er rekening mee dat updates onverwachte problemen kunnen veroorzaken."
+    "Plural": "Je mist de volgende DLC's om dit pakket te kunnen gebruiken."
   },
   "Status_DependencyMod": "Dit is een afhankelijkheids mod, maar het lijkt er op dat geen een pakket deze gebruikt.",
   "Status_SourceCodeNotAvailable": "De broncode van deze mod is niet beschikbaar. Gebruik deze niet, tenzij je de auteur vertrouwt.",

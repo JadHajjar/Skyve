@@ -450,6 +450,9 @@
   "CopyPlaysetLink": "Sao chép ID của playset này",
   "FailedToUploadPlayset": "Không thể tải lên playset của bạn",
   "FailedToDeletePlayset": "Không thể xóa playset của bạn",
+  "ExternalLinkTitle": "Open external link",
+  "ExternalLinkWarning": "This link leads to {0}, a website outside of Paradox Mods and Skyve. Only continue if you trust this website.",
+  "ExternalLinkQuestion": "Do you want to open it?",
   "FailedToUpdatePlayset": "Không thể cập nhật playset của bạn",
   "ImportFromLink": "Nhập hồ sơ bằng ID hồ sơ",
   "PastePlaysetId": "Nhập ID hoặc Liên kết của playset bạn muốn nhập",
@@ -723,5 +726,11 @@
   "SubscribedPlayset": "Playset đã đăng ký",
   "ExportPlayset": "Xuất playset",
   "PlaysetSharedSuccessfully": "Playset của bạn đã được chia sẻ thành công.",
-  "FailedToSharePlayset": "Không thể chia sẻ playset của bạn. Vui lòng thử lại sau."
+  "FailedToSharePlayset": "Không thể chia sẻ playset của bạn. Vui lòng thử lại sau.",
+  "WorkshopTagsHint": "Click a tag to include it, click again to exclude it",
+  "WorkshopFeed": "Feed",
+  "WorkshopFeed_All": "All mods",
+  "WorkshopFeed_FollowedCreators": "By followed creators",
+  "IncludeCreditedMods": "Include credited mods",
+  "IncludeCreditedMods_Tip": "Also show the mods this creator is credited on as a collaborator"
 }
