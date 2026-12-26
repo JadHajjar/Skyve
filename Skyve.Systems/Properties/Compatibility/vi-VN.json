@@ -34,20 +34,20 @@
   "Reupload": "Tải lên lại",
   "CausesIssues": "Gây ra vấn đề",
   "SavesCantLoadWithoutIt": "Không thể tải bản lưu nếu thiếu nó",
-  "TestVersion": "phiên bản thử nghiệm",
+  "TestVersion": "Phiên bản thử nghiệm",
   "DependencyMod": "Mod phụ thuộc",
   "SourceCodeNotAvailable": "Không có mã nguồn",
   "MusicCanBeCopyrighted": "Nhạc đi kèm có thể có bản quyền",
   "IncompleteDescription": "Mô tả chưa đầy đủ",
-  "Successor": "Bản kế nhiệm",
+  "Successor": "Bản kế nhiệm ..",
   "LoadAfter": "Tải sau ..",
-  "Alternative": "Bản thay thế",
-  "SameFunctionality": "Cùng chức năng",
-  "RequirementAlternative": "Bản thay thế cho yêu cầu",
-  "IncompatibleWith": "Incompatible",
+  "Alternative": "Bản thay thế ..",
+  "SameFunctionality": "Cùng chức năng ..",
+  "RequirementAlternative": "Bản thay thế cho yêu cầu ..",
+  "IncompatibleWith": "Không tương thích với ..",
   "CausesIssuesWith": "Gây ra vấn đề với ..",
   "OptionalPackages": "Có các gói tùy chọn ..",
-  "RequiredPackages": "Yêu cầu ",
+  "RequiredPackages": "Yêu cầu ..",
   "StatusType": "Loại trạng thái",
   "InteractionType": "Loại tương tác",
   "MissingDependency": "Thiếu phụ thuộc",
@@ -60,13 +60,13 @@
   "Website": "Trang web",
   "Donation": "Quyên góp",
   "ManageCompatibilityData": "Quản lý tương thích",
-  "YourPackages": "Quản Lý Mods của bạn",
+  "YourPackages": "Quản lý mods của bạn",
   "AddPackages": "Thêm gói",
   "ConfirmEndSession": "Bạn có chắc muốn kết thúc phiên của mình không?",
   "CrDataLoadFailed": "Tải dữ liệu thất bại, hãy thử lại sau",
   "AddGlobalTag": "Thêm một thẻ toàn cục",
   "ReuseData": "Dùng lại dữ liệu trước đó",
-  "ReuseData_Tip": "Dùng lại dữ liệu tương thích từ gói bạn đã lưu gần nhất cho gói này.\r\nGiữ Shift để đồng thời áp dụng & tiếp tục",
+  "ReuseData_Tip": "Dùng lại dữ liệu tương thích từ gói bạn đã lưu gần nhất cho gói này.\nGiữ phím Shift để đồng thời áp dụng & tiếp tục",
   "PleaseReviewTheStability": "Vui lòng xem lại độ ổn định của gói này trước khi lưu.",
   "PleaseReviewPackageStatuses": "Vui lòng xem lại các trạng thái của gói này trước khi lưu.\r\nMột số có Loại trạng thái không hợp lệ.",
   "PleaseReviewPackageInteractions": "Vui lòng xem lại các tương tác của gói này trước khi lưu.\r\nMột số có Loại tương tác không hợp lệ.",
@@ -159,25 +159,25 @@
   "Stability_NumerousReports": "Hiện có nhiều báo cáo đang hoạt động cho '{0}'. Nên thận trọng trong khi vấn đề đang được điều tra.",
   "Stability_Obsolete": "'{0}' đã lỗi thời, không còn cần dùng đến, hoặc dư thừa do trò chơi hay các mod khác đã có cùng chức năng.",
   "Action_NoAction": "",
-  "Action_IncludeThis": "Bạn nên thêm '{0}' vào playset của mình",
+  "Action_IncludeThis": "Bạn nên thêm '{0}' vào cấu hình chơi của mình",
   "Action_IncludeOther": {
-    "One": "Bạn nên thêm '{1}' vào playset của mình.",
-    "Plural": "Bạn nên thêm các gói sau đây vào playset của mình."
+    "One": "Bạn nên thêm '{1}' vào cấu hình chơi của mình.",
+    "Plural": "Bạn nên thêm các gói sau đây vào cấu hình chơi của mình."
   },
   "Action_RequiresConfiguration": "Vui lòng làm theo các hướng dẫn sau:",
   "Action_SelectOne": {
     "One": "Bạn chỉ nên dùng một trong hai '{0}' và '{1}'.",
     "Plural": "Bạn chỉ nên dùng một trong số '{0}' và các gói sau đây."
   },
-  "Action_UnsubscribeThis": "Bạn nên gỡ bỏ hoàn toàn '{0}' khỏi tất cả các playset của mình.",
+  "Action_UnsubscribeThis": "Bạn nên gỡ bỏ hoàn toàn '{0}' khỏi tất cả các cấu hình chơi của mình.",
   "Action_UnsubscribeOther": {
-    "One": "Bạn nên gỡ bỏ hoàn toàn '{1}' khỏi tất cả các playset của mình.",
-    "Plural": "Bạn nên gỡ bỏ hoàn toàn các gói sau đây khỏi tất cả các playset của mình."
+    "One": "Bạn nên gỡ bỏ hoàn toàn '{1}' khỏi tất cả các cấu hình chơi của mình.",
+    "Plural": "Bạn nên gỡ bỏ hoàn toàn các gói sau đây khỏi tất cả các cấu hình chơi của mình."
   },
-  "Action_ExcludeThis": "Bạn nên loại bỏ '{0}' khỏi playset của mình.",
+  "Action_ExcludeThis": "Bạn nên loại bỏ '{0}' khỏi cấu hình chơi của mình.",
   "Action_ExcludeOther": {
-    "One": "Bạn nên loại bỏ '{1}' khỏi playset của mình.",
-    "Plural": "Bạn nên loại bỏ các gói sau đây khỏi playset của mình."
+    "One": "Bạn nên loại bỏ '{1}' khỏi cấu hình chơi của mình.",
+    "Plural": "Bạn nên loại bỏ các gói sau đây khỏi cấu hình chơi của mình."
   },
   "Action_DisableThis": "Bạn nên tắt '{0}'.",
   "Action_DisableOther": {
@@ -222,7 +222,7 @@
   "CRT_RequestReview": "Trạng thái yêu cầu đánh giá",
   "CRT_Info": "Thông tin",
   "LastReviewDate": "Lần đánh giá gần nhất vào {0}",
-  "RequestReviewInfo": "Đang gặp vấn đề với gói này?\r\nYêu cầu đánh giá mới tại đây:",
+  "RequestReviewInfo": "Đang gặp vấn đề với gói này?",
   "RequestReview": "Yêu cầu đánh giá",
   "MissingDependencyCount": {
     "One": "{0} {1} đang thiếu phụ thuộc",
@@ -264,7 +264,7 @@
   "VisualMod": "Mod hình ảnh",
   "SimulationMod": "Mod mô phỏng",
   "IMTMarkings": "Vạch kẻ IMT",
-  "RenderItPreset": "Cài đặt sẵn Render it!",
+  "RenderItPreset": "Cài đặt Render it!",
   "POFont": "Phông/Mô-đun Procedural Object",
   "NameList": "Danh sách tên / Bản dịch trò chơi",
   "MapSavegame": {
